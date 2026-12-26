@@ -1,0 +1,5 @@
+source/build/
+source/sdkconfig
+source/sdkconfig.old
+source/tests/results/
+__pycache__/

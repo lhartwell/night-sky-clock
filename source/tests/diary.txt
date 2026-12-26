@@ -1,0 +1,3105 @@
+== pages
+     0.00 join
+     0.00 light 60
+     4.44 fetch weather 0
+     5.24 fetch orbit
+     6.14 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     6.14 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     6.14 fetch launches 0
+     6.50 screen start a9952ccab80095ed
+     6.84 fetch score
+    27.50 screen ready ee187106769029f4
+    28.50 screen right 30a7deb2fc9f2aad
+    29.50 screen right 213c6bb8ce0520c0
+    30.50 screen right 6c9baf6dd5538c3e
+    31.50 screen right 8b246df87a8c99c3
+    32.50 screen right b23022b364f8a0d9
+    33.50 screen right 1d6def7839f1b2f0
+    34.50 screen right 78f2a9b6f3981698
+    35.50 screen right 1a68d74a20aeb634
+    36.50 screen right 88eb5cd07af773f2
+    37.50 screen right 4e52c52da385c81d
+    38.50 screen right eb0a9dcdbb19d5df
+    39.50 screen right a67a818592a6a142
+    40.50 screen right 93ee0f962c5ed3f9
+    41.50 screen right 06c9b020104eafab
+    43.50 screen back d4d41b6b523715ee
+    45.50 screen back 6c9baf6dd5538c3e
+    47.50 screen back 213c6bb8ce0520c0
+    49.50 screen back 30a7deb2fc9f2aad
+    51.50 screen back 72f4ae924c61a1d4
+    53.50 screen back 539a78584c2fe9ac
+    55.50 screen back 42aabf1a306c4f56
+    57.50 screen back a413d4295e61d240
+    59.50 screen back 7b63c25632d7a36e
+    61.50 screen back 75d9c99c0235e8bf
+    63.50 screen back 4338c063507ea041
+    65.50 screen back fea895eabce07b2e
+    67.50 screen back d16475ac47994423
+    69.50 screen back c33e038838b7e734
+    70.50 screen plus d16475ac47994423
+    71.50 screen plus fea895eabce07b2e
+    72.50 screen plus 4338c063507ea041
+    73.50 screen plus e2d277c48b420ccf
+    74.50 screen plus 45a440d046e0edac
+    75.50 screen plus 053d64e35c5ee8f2
+    75.62 saved quntil=8b262e6b
+    75.62 saved qnight=00
+    75.62 saved qfrom=16
+    75.62 saved qto=07
+    76.50 screen list 69da163a40229936
+    76.62 saved quntil=00000000
+    77.12 saved quntil=8d262e6b
+    78.50 screen list3 69da163a40229936
+    79.50 screen next 69da163a40229936
+    80.50 screen boot 45a440d046e0edac
+    81.50 screen boot bfc29e1b8518dad0
+    82.50 screen boot 4338c063507ea041
+    83.50 screen boot fea895eabce07b2e
+   113.01 light 15
+   179.50 screen gone home d88bb739839d804f
+   179.61 light 20
+   180.50 screen dim 96beb07b3adbd29b
+   180.60 light 25
+   181.50 screen red 3f9d3696b343cf83
+   181.61 light 60
+   182.50 screen normal 96beb07b3adbd29b
+   184.02 look 0
+   184.02 saved look=00
+   185.50 screen tuning 2597f97d9be4eb40
+   187.02 look 1
+   187.02 saved look=01
+   189.42 look 2
+   189.42 saved look=02
+   201.50 screen tuned 96beb07b3adbd29b
+   203.50 screen short swipe 2b8f92c71cc38c32
+   204.50 screen too short 2b8f92c71cc38c32
+   204.50 end
+== quiet
+     0.00 join
+     0.00 light 60
+     4.44 fetch weather 0
+     5.24 fetch orbit
+     6.14 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     6.14 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     6.14 fetch launches 0
+     6.50 screen start a9952ccab80095ed
+     6.84 fetch score
+    27.50 screen ready ee187106769029f4
+    27.62 saved quntil=5b262e6b
+    27.62 saved qnight=00
+    27.62 saved qfrom=16
+    27.62 saved qto=07
+    28.50 screen bell 4390ed246d8e1888
+    34.62 saved quntil=00000000
+    35.50 screen bell again 31b07bf1f46d5952
+    37.50 screen quiet page? a413d4295e61d240
+    37.62 saved quntil=65262e6b
+    38.50 screen quiet 5b0fc55fee39f68b
+    38.63 saved quntil=00000000
+    39.50 screen loud a413d4295e61d240
+    39.71 saved quntil=67262e6b
+    41.50 screen not enough 5b0fc55fee39f68b
+    43.50 screen swiped 42aabf1a306c4f56
+    44.50 screen nightly 42aabf1a306c4f56
+    46.50 screen leave it 42aabf1a306c4f56
+    76.01 light 15
+    87.50 screen dark 42aabf1a306c4f56
+   907.76 fetch weather 0
+  1808.56 fetch weather 0
+  2709.36 fetch weather 0
+  3610.16 fetch weather 0
+  3610.96 fetch launches 0
+  4511.66 fetch weather 0
+  5412.46 fetch weather 0
+  6313.26 fetch weather 0
+  7214.06 fetch weather 0
+  7214.86 fetch launches 0
+  8115.56 fetch weather 0
+  9016.36 fetch weather 0
+  9917.16 fetch weather 0
+ 10817.96 fetch weather 0
+ 10818.76 fetch launches 0
+ 11719.46 fetch weather 0
+ 12620.26 fetch weather 0
+ 13521.06 fetch weather 0
+ 14421.86 fetch weather 0
+ 14422.66 fetch launches 0
+ 15323.36 fetch weather 0
+ 16224.16 fetch weather 0
+ 17124.96 fetch weather 0
+ 18025.76 fetch weather 0
+ 18026.56 fetch launches 0
+ 18927.26 fetch weather 0
+ 19828.06 fetch weather 0
+ 20728.86 fetch weather 0
+ 21612.04 fetch score
+ 21627.65 fetch launches 0
+ 21633.35 fetch weather 0
+ 21688.50 screen later f783903631446525
+ 21688.62 saved quntil=00000000
+ 21688.62 light 60
+ 21719.01 light 15
+ 22534.15 fetch weather 0
+ 23434.94 fetch weather 0
+ 24335.74 fetch weather 0
+ 25231.54 fetch launches 0
+ 25237.24 fetch weather 0
+ 26138.04 fetch weather 0
+ 27038.85 fetch weather 0
+ 27939.65 fetch weather 0
+ 28835.44 fetch launches 0
+ 28841.15 fetch weather 0
+ 29741.94 fetch weather 0
+ 30642.74 fetch weather 0
+ 31543.54 fetch weather 0
+ 32439.35 fetch launches 0
+ 32445.04 fetch weather 0
+ 33345.85 fetch weather 0
+ 34246.64 fetch weather 0
+ 35147.44 fetch weather 0
+ 36043.25 fetch launches 0
+ 36048.94 fetch weather 0
+ 36949.75 fetch weather 0
+ 37850.54 fetch weather 0
+ 38751.35 fetch weather 0
+ 39647.14 fetch launches 0
+ 39652.85 fetch weather 0
+ 40553.64 fetch weather 0
+ 41454.44 fetch weather 0
+ 42355.25 fetch weather 0
+ 43216.86 fetch orbit
+ 43217.76 fetch score
+ 43250.74 fetch launches 0
+ 43256.44 fetch weather 0
+ 43852.24 fetch launches 0
+ 44157.94 fetch weather 0
+ 44453.74 fetch launches 0
+ 45054.44 fetch launches 0
+ 45060.14 fetch weather 0
+ 45655.94 fetch launches 0
+ 45840.01 light 60
+ 45961.64 fetch weather 0
+ 46257.44 fetch launches 0
+ 46858.14 fetch launches 0
+ 46863.84 fetch weather 0
+ 47459.64 fetch launches 0
+ 47765.34 fetch weather 0
+ 48061.14 fetch launches 0
+ 48666.84 fetch weather 0
+ 49567.64 fetch weather 0
+ 50468.44 fetch weather 0
+ 50489.50 screen morning d63ae4929de63b02
+ 50489.50 end
+== alerts
+     0.00 join
+     0.00 light 60
+     4.44 fetch weather 0
+     5.24 fetch orbit
+     6.14 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     6.14 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     6.14 fetch launches 0
+     6.50 screen start a9952ccab80095ed
+     6.84 fetch score
+    27.50 screen ready ee187106769029f4
+   907.76 fetch weather 0
+  1808.56 fetch weather 0
+  2709.36 fetch weather 0
+  3610.16 fetch weather 0
+  3610.96 fetch launches 0
+  4511.66 fetch weather 0
+  5412.46 fetch weather 0
+  6313.26 fetch weather 0
+  7214.06 fetch weather 0
+  7214.86 fetch launches 0
+  8115.56 fetch weather 0
+  9016.36 fetch weather 0
+  9917.16 fetch weather 0
+ 10817.96 fetch weather 0
+ 10818.76 fetch launches 0
+ 11719.46 fetch weather 0
+ 12620.26 fetch weather 0
+ 13440.01 light 15
+ 13521.06 fetch weather 0
+ 14421.86 fetch weather 0
+ 14422.66 fetch launches 0
+ 15323.36 fetch weather 0
+ 16224.16 fetch weather 0
+ 17124.96 fetch weather 0
+ 18025.76 fetch weather 0
+ 18026.56 fetch launches 0
+ 18927.26 fetch weather 0
+ 19828.06 fetch weather 0
+ 20728.86 fetch weather 0
+ 21612.04 fetch score
+ 21627.65 fetch launches 0
+ 21633.35 fetch weather 0
+ 22534.15 fetch weather 0
+ 23434.94 fetch weather 0
+ 24335.74 fetch weather 0
+ 25231.54 fetch launches 0
+ 25237.24 fetch weather 0
+ 26138.04 fetch weather 0
+ 27038.85 fetch weather 0
+ 27939.65 fetch weather 0
+ 28835.44 fetch launches 0
+ 28841.15 fetch weather 0
+ 29741.94 fetch weather 0
+ 30642.74 fetch weather 0
+ 31543.54 fetch weather 0
+ 32439.35 fetch launches 0
+ 32445.04 fetch weather 0
+ 33345.85 fetch weather 0
+ 34246.64 fetch weather 0
+ 35147.44 fetch weather 0
+ 36028.50 screen hours 0125731bf17cd209
+ 36044.25 fetch launches 0
+ 36049.94 fetch weather 0
+ 36950.75 fetch weather 0
+ 37851.54 fetch weather 0
+ 38752.35 fetch weather 0
+ 39648.14 fetch launches 0
+ 39653.85 fetch weather 0
+ 40554.64 fetch weather 0
+ 41455.44 fetch weather 0
+ 42240.01 light 60
+ 42356.25 fetch weather 0
+ 43207.04 fetch orbit
+ 43218.76 fetch score
+ 43249.36 fetch launches 0
+ 43260.06 fetch weather 0
+ 43850.86 fetch launches 0
+ 44161.56 fetch weather 0
+ 44452.36 fetch launches 0
+ 45053.06 fetch launches 0
+ 45063.76 fetch weather 0
+ 45654.56 fetch launches 0
+ 45965.26 fetch weather 0
+ 46256.06 fetch launches 0
+ 46856.76 fetch launches 0
+ 46867.46 fetch weather 0
+ 47458.26 fetch launches 0
+ 47768.96 fetch weather 0
+ 48059.76 fetch launches 0
+ 48670.46 fetch weather 0
+ 49571.26 fetch weather 0
+ 50472.06 fetch weather 0
+ 51372.86 fetch weather 0
+ 51663.66 fetch launches 0
+ 52274.36 fetch weather 0
+ 53175.16 fetch weather 0
+ 54075.96 fetch weather 0
+ 54976.76 fetch weather 0
+ 55267.56 fetch launches 0
+ 55878.26 fetch weather 0
+ 56779.06 fetch weather 0
+ 57679.86 fetch weather 0
+ 58580.66 fetch weather 0
+ 58871.46 fetch launches 0
+ 59482.16 fetch weather 0
+ 60382.96 fetch weather 0
+ 61283.76 fetch weather 0
+ 62184.56 fetch weather 0
+ 62475.36 fetch launches 0
+ 63086.06 fetch weather 0
+ 63986.86 fetch weather 0
+ 64819.97 fetch score
+ 64890.57 fetch weather 0
+ 65791.37 fetch weather 0
+ 66077.17 fetch launches 0
+ 66692.87 fetch weather 0
+ 67593.67 fetch weather 0
+ 68494.47 fetch weather 0
+ 69395.27 fetch weather 0
+ 69681.07 fetch launches 0
+ 70296.77 fetch weather 0
+ 71197.57 fetch weather 0
+ 72029.50 screen hours c84ccc2d7961b58a
+ 72100.37 fetch weather 0
+ 73001.17 fetch weather 0
+ 73281.97 fetch launches 0
+ 73902.67 fetch weather 0
+ 74803.47 fetch weather 0
+ 75704.27 fetch weather 0
+ 76605.07 fetch weather 0
+ 76885.87 fetch launches 0
+ 77506.57 fetch weather 0
+ 78407.37 fetch weather 0
+ 79308.17 fetch weather 0
+ 80208.97 fetch weather 0
+ 80489.77 fetch launches 0
+ 81110.47 fetch weather 0
+ 82011.27 fetch weather 0
+ 82912.07 fetch weather 0
+ 83812.87 fetch weather 0
+ 84093.67 fetch launches 0
+ 84714.37 fetch weather 0
+ 85615.17 fetch weather 0
+ 86410.97 fetch orbit
+ 86422.63 fetch score
+ 86518.23 fetch weather 0
+ 87419.03 fetch weather 0
+ 87694.83 fetch launches 0
+ 88320.53 fetch weather 0
+ 89221.33 fetch weather 0
+ 90122.13 fetch weather 0
+ 91022.93 fetch weather 0
+ 91298.73 fetch launches 0
+ 91924.43 fetch weather 0
+ 92825.23 fetch weather 0
+ 93726.03 fetch weather 0
+ 94626.83 fetch weather 0
+ 94902.63 fetch launches 0
+ 95528.33 fetch weather 0
+ 96429.13 fetch weather 0
+ 97329.93 fetch weather 0
+ 98230.73 fetch weather 0
+ 98506.53 fetch launches 0
+ 99132.23 fetch weather 0
+ 99840.01 light 15
+100033.03 fetch weather 0
+100933.83 fetch weather 0
+101834.63 fetch weather 0
+102110.43 fetch launches 0
+102736.13 fetch weather 0
+103636.93 fetch weather 0
+104537.73 fetch weather 0
+105438.53 fetch weather 0
+105714.33 fetch launches 0
+106340.03 fetch weather 0
+107240.83 fetch weather 0
+108024.02 fetch score
+108030.50 screen hours d4b21770edac70a3
+108145.62 fetch weather 0
+109046.42 fetch weather 0
+109317.22 fetch launches 0
+109947.92 fetch weather 0
+110848.72 fetch weather 0
+111749.52 fetch weather 0
+112650.32 fetch weather 0
+112921.12 fetch launches 0
+113551.82 fetch weather 0
+114452.62 fetch weather 0
+115353.42 fetch weather 0
+116254.22 fetch weather 0
+116525.02 fetch launches 0
+117155.72 fetch weather 0
+118056.52 fetch weather 0
+118957.32 fetch weather 0
+119858.12 fetch weather 0
+120128.92 fetch launches 0
+120759.62 fetch weather 0
+121660.42 fetch weather 0
+122561.22 fetch weather 0
+123462.02 fetch weather 0
+123732.82 fetch launches 0
+124363.52 fetch weather 0
+125264.32 fetch weather 0
+126165.12 fetch weather 0
+127065.92 fetch weather 0
+127336.72 fetch launches 0
+127967.42 fetch weather 0
+128640.01 light 60
+128868.22 fetch weather 0
+129614.02 fetch orbit
+129630.72 fetch score
+129771.32 fetch weather 0
+130672.12 fetch weather 0
+130937.92 fetch launches 0
+131573.62 fetch weather 0
+132474.42 fetch weather 0
+133375.22 fetch weather 0
+134276.02 fetch weather 0
+134541.82 fetch launches 0
+135177.52 fetch weather 0
+136078.32 fetch weather 0
+136979.12 fetch weather 0
+137879.92 fetch weather 0
+138145.72 fetch launches 0
+138781.42 fetch weather 0
+139682.22 fetch weather 0
+140583.02 fetch weather 0
+141483.82 fetch weather 0
+141749.62 fetch launches 0
+142385.32 fetch weather 0
+143286.12 fetch weather 0
+144031.50 screen hours d79e54613155092e
+144186.92 fetch weather 0
+145087.72 fetch weather 0
+145353.52 fetch launches 0
+145989.22 fetch weather 0
+146890.02 fetch weather 0
+147790.82 fetch weather 0
+148691.62 fetch weather 0
+148957.42 fetch launches 0
+149593.12 fetch weather 0
+150493.92 fetch weather 0
+151232.05 fetch score
+151397.65 fetch weather 0
+152298.45 fetch weather 0
+152559.25 fetch launches 0
+153199.95 fetch weather 0
+154100.75 fetch weather 0
+155001.55 fetch weather 0
+155902.35 fetch weather 0
+156163.15 fetch launches 0
+156803.85 fetch weather 0
+157704.65 fetch weather 0
+158605.45 fetch weather 0
+159506.25 fetch weather 0
+159767.05 fetch launches 0
+160407.75 fetch weather 0
+161308.55 fetch weather 0
+162209.35 fetch weather 0
+163110.15 fetch weather 0
+163370.95 fetch launches 0
+164011.65 fetch weather 0
+164912.45 fetch weather 0
+165813.25 fetch weather 0
+166714.05 fetch weather 0
+166974.85 fetch launches 0
+167615.55 fetch weather 0
+168516.35 fetch weather 0
+169417.15 fetch weather 0
+170317.95 fetch weather 0
+170578.75 fetch launches 0
+171219.45 fetch weather 0
+172120.25 fetch weather 0
+172816.05 fetch orbit
+172837.72 fetch score
+173023.32 fetch weather 0
+173924.12 fetch weather 0
+174179.92 fetch launches 0
+174825.62 fetch weather 0
+175726.42 fetch weather 0
+176627.22 fetch weather 0
+177528.02 fetch weather 0
+177783.82 fetch launches 0
+178429.52 fetch weather 0
+179330.32 fetch weather 0
+180032.50 screen hours e61f8d35bffcf97b
+180233.12 fetch weather 0
+181133.92 fetch weather 0
+181384.72 fetch launches 0
+182035.42 fetch weather 0
+182936.22 fetch weather 0
+183837.02 fetch weather 0
+184737.82 fetch weather 0
+184988.62 fetch launches 0
+185639.32 fetch weather 0
+186240.01 light 15
+186540.12 fetch weather 0
+187440.92 fetch weather 0
+188341.72 fetch weather 0
+188592.52 fetch launches 0
+189243.22 fetch weather 0
+190144.02 fetch weather 0
+191044.82 fetch weather 0
+191945.62 fetch weather 0
+192196.42 fetch launches 0
+192847.12 fetch weather 0
+193747.92 fetch weather 0
+194441.12 fetch score
+194651.72 fetch weather 0
+195552.52 fetch weather 0
+195798.32 fetch launches 0
+196454.02 fetch weather 0
+197354.82 fetch weather 0
+198255.62 fetch weather 0
+199156.42 fetch weather 0
+199402.22 fetch launches 0
+200057.92 fetch weather 0
+200958.72 fetch weather 0
+201859.52 fetch weather 0
+202760.32 fetch weather 0
+203006.12 fetch launches 0
+203661.82 fetch weather 0
+204562.62 fetch weather 0
+205463.42 fetch weather 0
+206364.22 fetch weather 0
+206610.02 fetch launches 0
+207265.72 fetch weather 0
+208166.52 fetch weather 0
+209067.32 fetch weather 0
+209968.12 fetch weather 0
+210213.92 fetch launches 0
+210869.62 fetch weather 0
+211770.42 fetch weather 0
+212671.22 fetch weather 0
+213572.02 fetch weather 0
+213817.82 fetch launches 0
+214473.52 fetch weather 0
+215040.01 light 60
+215374.32 fetch weather 0
+216017.12 fetch orbit
+216033.50 screen hours 10a34a10eaeba5f3
+216041.83 fetch score
+216277.43 fetch weather 0
+217111.51 sound 11
+217178.23 fetch weather 0
+217351.51 sound 12
+217419.03 fetch launches 0
+218082.11 fetch weather 0
+218982.91 fetch weather 0
+219883.71 fetch weather 0
+220784.51 fetch weather 0
+221020.31 fetch launches 0
+221686.01 fetch weather 0
+222586.81 fetch weather 0
+223487.61 fetch weather 0
+224388.41 fetch weather 0
+224624.21 fetch launches 0
+225289.91 fetch weather 0
+226190.71 fetch weather 0
+227091.51 fetch weather 0
+227992.31 fetch weather 0
+228228.11 fetch launches 0
+228893.81 fetch weather 0
+229794.61 fetch weather 0
+230695.41 fetch weather 0
+231596.21 fetch weather 0
+231832.01 fetch launches 0
+232497.71 fetch weather 0
+233398.51 fetch weather 0
+234299.31 fetch weather 0
+235200.11 fetch weather 0
+235435.91 fetch launches 0
+236101.61 fetch weather 0
+237002.41 fetch weather 0
+237643.21 fetch score
+237903.81 fetch weather 0
+238804.61 fetch weather 0
+239040.41 fetch launches 0
+239708.44 fetch weather 0
+240609.24 fetch weather 0
+241510.04 fetch weather 0
+242410.84 fetch weather 0
+242641.64 fetch launches 0
+243312.34 fetch weather 0
+244213.14 fetch weather 0
+245113.94 fetch weather 0
+246014.74 fetch weather 0
+246245.54 fetch launches 0
+246916.24 fetch weather 0
+247817.04 fetch weather 0
+248717.84 fetch weather 0
+249618.64 fetch weather 0
+249849.44 fetch launches 0
+250520.14 fetch weather 0
+251420.94 fetch weather 0
+252034.50 screen hours 86606a55479ed9cd
+252324.74 fetch weather 0
+253225.54 fetch weather 0
+253451.34 fetch launches 0
+254127.04 fetch weather 0
+255027.84 fetch weather 0
+255928.64 fetch weather 0
+256829.44 fetch weather 0
+257055.24 fetch launches 0
+257730.94 fetch weather 0
+258631.74 fetch weather 0
+259222.54 fetch orbit
+259249.22 fetch score
+259534.82 fetch weather 0
+260435.62 fetch weather 0
+260656.42 fetch launches 0
+261337.12 fetch weather 0
+262237.92 fetch weather 0
+263138.72 fetch weather 0
+264039.52 fetch weather 0
+264260.32 fetch launches 0
+264941.02 fetch weather 0
+265841.82 fetch weather 0
+266742.62 fetch weather 0
+267643.42 fetch weather 0
+267864.22 fetch launches 0
+268544.92 fetch weather 0
+269445.72 fetch weather 0
+270346.52 fetch weather 0
+271247.32 fetch weather 0
+271468.12 fetch launches 0
+272148.82 fetch weather 0
+272640.01 light 15
+273049.62 fetch weather 0
+273950.42 fetch weather 0
+274851.22 fetch weather 0
+275072.02 fetch launches 0
+275752.72 fetch weather 0
+276653.52 fetch weather 0
+277554.32 fetch weather 0
+278455.12 fetch weather 0
+278675.92 fetch launches 0
+279356.62 fetch weather 0
+280257.42 fetch weather 0
+280850.61 fetch score
+281161.21 fetch weather 0
+282062.01 fetch weather 0
+282277.81 fetch launches 0
+282963.51 fetch weather 0
+283864.31 fetch weather 0
+284765.11 fetch weather 0
+285665.91 fetch weather 0
+285881.71 fetch launches 0
+286567.41 fetch weather 0
+287468.21 fetch weather 0
+288035.50 screen hours bd39f44f064ce5e1
+288371.01 fetch weather 0
+289271.81 fetch weather 0
+289482.61 fetch launches 0
+290173.31 fetch weather 0
+291074.11 fetch weather 0
+291974.91 fetch weather 0
+292875.71 fetch weather 0
+293086.51 fetch launches 0
+293777.21 fetch weather 0
+294678.01 fetch weather 0
+295578.81 fetch weather 0
+296479.61 fetch weather 0
+296690.41 fetch launches 0
+297381.11 fetch weather 0
+298281.91 fetch weather 0
+299182.71 fetch weather 0
+300083.51 fetch weather 0
+300294.31 fetch launches 0
+300717.51 sound 11
+300718.01 light 60
+300957.51 sound 12
+300985.01 fetch weather 0
+301303.51 light 15
+301440.01 light 60
+301888.19 fetch weather 0
+302423.99 fetch orbit
+302455.68 fetch score
+302791.28 fetch weather 0
+303692.08 fetch weather 0
+303897.88 fetch launches 0
+304593.58 fetch weather 0
+305494.38 fetch weather 0
+306395.18 fetch weather 0
+307295.98 fetch weather 0
+307501.78 fetch launches 0
+308197.48 fetch weather 0
+309098.28 fetch weather 0
+309999.08 fetch weather 0
+310899.88 fetch weather 0
+311105.68 fetch launches 0
+311801.38 fetch weather 0
+312702.18 fetch weather 0
+313602.98 fetch weather 0
+314503.78 fetch weather 0
+314709.58 fetch launches 0
+315405.28 fetch weather 0
+316306.08 fetch weather 0
+317206.88 fetch weather 0
+318107.68 fetch weather 0
+318313.48 fetch launches 0
+319009.18 fetch weather 0
+319909.98 fetch weather 0
+320810.78 fetch weather 0
+321711.58 fetch weather 0
+321917.38 fetch launches 0
+322613.08 fetch weather 0
+323513.88 fetch weather 0
+324036.50 screen hours d23db64ed2909ad0
+324036.50 end
+== flyover
+     0.00 join
+     0.00 light 60
+     4.44 fetch weather 0
+     5.24 fetch orbit
+     6.14 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     6.14 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     6.14 fetch launches 0
+     6.50 screen start a9952ccab80095ed
+     6.84 fetch score
+    27.50 screen ready ee187106769029f4
+   907.76 fetch weather 0
+  1808.56 fetch weather 0
+  2709.36 fetch weather 0
+  3610.16 fetch weather 0
+  3610.96 fetch launches 0
+  4511.66 fetch weather 0
+  5412.46 fetch weather 0
+  6313.26 fetch weather 0
+  7214.06 fetch weather 0
+  7214.86 fetch launches 0
+  8115.56 fetch weather 0
+  9016.36 fetch weather 0
+  9917.16 fetch weather 0
+ 10817.96 fetch weather 0
+ 10818.76 fetch launches 0
+ 11719.46 fetch weather 0
+ 12620.26 fetch weather 0
+ 13440.01 light 15
+ 13521.06 fetch weather 0
+ 14421.86 fetch weather 0
+ 14422.66 fetch launches 0
+ 15323.36 fetch weather 0
+ 16224.16 fetch weather 0
+ 17124.96 fetch weather 0
+ 18025.76 fetch weather 0
+ 18026.56 fetch launches 0
+ 18927.26 fetch weather 0
+ 19828.06 fetch weather 0
+ 20728.86 fetch weather 0
+ 21612.04 fetch score
+ 21627.65 fetch launches 0
+ 21633.35 fetch weather 0
+ 22534.15 fetch weather 0
+ 23434.94 fetch weather 0
+ 24335.74 fetch weather 0
+ 25231.54 fetch launches 0
+ 25237.24 fetch weather 0
+ 26138.04 fetch weather 0
+ 27038.85 fetch weather 0
+ 27939.65 fetch weather 0
+ 28835.44 fetch launches 0
+ 28841.15 fetch weather 0
+ 29741.94 fetch weather 0
+ 30642.74 fetch weather 0
+ 31543.54 fetch weather 0
+ 32439.35 fetch launches 0
+ 32445.04 fetch weather 0
+ 33345.85 fetch weather 0
+ 34246.64 fetch weather 0
+ 35147.44 fetch weather 0
+ 36043.25 fetch launches 0
+ 36048.94 fetch weather 0
+ 36949.75 fetch weather 0
+ 37850.54 fetch weather 0
+ 38751.35 fetch weather 0
+ 39647.14 fetch launches 0
+ 39652.85 fetch weather 0
+ 40553.64 fetch weather 0
+ 41454.44 fetch weather 0
+ 42240.01 light 60
+ 42355.25 fetch weather 0
+ 43216.86 fetch orbit
+ 43217.76 fetch score
+ 43250.74 fetch launches 0
+ 43256.44 fetch weather 0
+ 43852.24 fetch launches 0
+ 44157.94 fetch weather 0
+ 44453.74 fetch launches 0
+ 45054.44 fetch launches 0
+ 45060.14 fetch weather 0
+ 45655.94 fetch launches 0
+ 45961.64 fetch weather 0
+ 46257.44 fetch launches 0
+ 46858.14 fetch launches 0
+ 46863.84 fetch weather 0
+ 47459.64 fetch launches 0
+ 47765.34 fetch weather 0
+ 48061.14 fetch launches 0
+ 48666.84 fetch weather 0
+ 49567.64 fetch weather 0
+ 50468.44 fetch weather 0
+ 51369.24 fetch weather 0
+ 51665.04 fetch launches 0
+ 52270.74 fetch weather 0
+ 53171.54 fetch weather 0
+ 54072.34 fetch weather 0
+ 54973.14 fetch weather 0
+ 55268.94 fetch launches 0
+ 55874.64 fetch weather 0
+ 56775.44 fetch weather 0
+ 57676.24 fetch weather 0
+ 58577.04 fetch weather 0
+ 58872.84 fetch launches 0
+ 59478.54 fetch weather 0
+ 60379.34 fetch weather 0
+ 61280.14 fetch weather 0
+ 62180.94 fetch weather 0
+ 62476.74 fetch launches 0
+ 63082.44 fetch weather 0
+ 63983.24 fetch weather 0
+ 64819.04 fetch score
+ 64886.95 fetch weather 0
+ 65787.75 fetch weather 0
+ 66078.55 fetch launches 0
+ 66689.25 fetch weather 0
+ 67590.05 fetch weather 0
+ 68490.85 fetch weather 0
+ 69391.65 fetch weather 0
+ 69682.45 fetch launches 0
+ 70293.15 fetch weather 0
+ 71193.95 fetch weather 0
+ 72094.75 fetch weather 0
+ 72995.55 fetch weather 0
+ 73286.35 fetch launches 0
+ 73897.05 fetch weather 0
+ 74797.85 fetch weather 0
+ 75698.65 fetch weather 0
+ 76599.45 fetch weather 0
+ 76890.25 fetch launches 0
+ 77500.95 fetch weather 0
+ 78401.75 fetch weather 0
+ 79302.55 fetch weather 0
+ 80203.35 fetch weather 0
+ 80494.15 fetch launches 0
+ 81104.85 fetch weather 0
+ 82005.65 fetch weather 0
+ 82906.45 fetch weather 0
+ 83807.25 fetch weather 0
+ 84098.05 fetch launches 0
+ 84708.75 fetch weather 0
+ 85609.55 fetch weather 0
+ 86423.79 fetch orbit
+ 86424.69 fetch score
+ 86512.60 fetch weather 0
+ 87413.40 fetch weather 0
+ 87699.20 fetch launches 0
+ 88314.90 fetch weather 0
+ 89215.70 fetch weather 0
+ 90116.50 fetch weather 0
+ 91017.30 fetch weather 0
+ 91303.10 fetch launches 0
+ 91918.80 fetch weather 0
+ 92819.60 fetch weather 0
+ 93720.40 fetch weather 0
+ 94621.20 fetch weather 0
+ 94907.00 fetch launches 0
+ 95522.70 fetch weather 0
+ 96423.50 fetch weather 0
+ 97324.30 fetch weather 0
+ 98225.10 fetch weather 0
+ 98510.90 fetch launches 0
+ 99126.60 fetch weather 0
+ 99840.01 light 15
+100027.40 fetch weather 0
+100928.20 fetch weather 0
+101829.00 fetch weather 0
+102114.80 fetch launches 0
+102730.50 fetch weather 0
+103631.30 fetch weather 0
+104532.10 fetch weather 0
+105432.90 fetch weather 0
+105718.70 fetch launches 0
+106334.40 fetch weather 0
+107235.20 fetch weather 0
+108026.00 fetch score
+108138.99 fetch weather 0
+109039.79 fetch weather 0
+109320.59 fetch launches 0
+109941.29 fetch weather 0
+110842.09 fetch weather 0
+111742.89 fetch weather 0
+112643.69 fetch weather 0
+112924.49 fetch launches 0
+113545.19 fetch weather 0
+114445.99 fetch weather 0
+115346.79 fetch weather 0
+116247.59 fetch weather 0
+116528.39 fetch launches 0
+117149.09 fetch weather 0
+118049.89 fetch weather 0
+118950.69 fetch weather 0
+119851.49 fetch weather 0
+120132.29 fetch launches 0
+120752.99 fetch weather 0
+121653.79 fetch weather 0
+122554.59 fetch weather 0
+123455.39 fetch weather 0
+123736.19 fetch launches 0
+124356.89 fetch weather 0
+125257.69 fetch weather 0
+126158.49 fetch weather 0
+127059.29 fetch weather 0
+127340.09 fetch launches 0
+127960.79 fetch weather 0
+128640.01 light 60
+128861.59 fetch weather 0
+129630.83 fetch orbit
+129631.73 fetch score
+129764.70 fetch weather 0
+130665.50 fetch weather 0
+130941.30 fetch launches 0
+131567.00 fetch weather 0
+132467.80 fetch weather 0
+133368.60 fetch weather 0
+134269.40 fetch weather 0
+134545.20 fetch launches 0
+135170.90 fetch weather 0
+136071.70 fetch weather 0
+136972.50 fetch weather 0
+137873.30 fetch weather 0
+138149.10 fetch launches 0
+138774.80 fetch weather 0
+139675.60 fetch weather 0
+140576.40 fetch weather 0
+141477.20 fetch weather 0
+141753.00 fetch launches 0
+142378.70 fetch weather 0
+143279.50 fetch weather 0
+144180.30 fetch weather 0
+145081.10 fetch weather 0
+145356.90 fetch launches 0
+145982.60 fetch weather 0
+146883.40 fetch weather 0
+147784.20 fetch weather 0
+148685.00 fetch weather 0
+148960.80 fetch launches 0
+149586.50 fetch weather 0
+150487.30 fetch weather 0
+151233.10 fetch score
+151391.02 fetch weather 0
+152291.82 fetch weather 0
+152562.62 fetch launches 0
+153193.32 fetch weather 0
+154094.12 fetch weather 0
+154994.92 fetch weather 0
+155895.72 fetch weather 0
+156166.52 fetch launches 0
+156797.22 fetch weather 0
+157698.02 fetch weather 0
+158598.82 fetch weather 0
+159499.62 fetch weather 0
+159770.42 fetch launches 0
+160401.12 fetch weather 0
+161301.92 fetch weather 0
+162202.72 fetch weather 0
+163103.52 fetch weather 0
+163374.32 fetch launches 0
+164005.02 fetch weather 0
+164905.82 fetch weather 0
+165806.62 fetch weather 0
+166707.42 fetch weather 0
+166978.22 fetch launches 0
+167608.92 fetch weather 0
+168509.72 fetch weather 0
+169410.52 fetch weather 0
+170311.32 fetch weather 0
+170582.12 fetch launches 0
+171212.82 fetch weather 0
+172113.62 fetch weather 0
+172837.86 fetch orbit
+172838.76 fetch score
+173016.69 fetch weather 0
+173917.49 fetch weather 0
+174183.29 fetch launches 0
+174818.99 fetch weather 0
+175719.79 fetch weather 0
+176620.59 fetch weather 0
+177521.39 fetch weather 0
+177787.19 fetch launches 0
+178422.89 fetch weather 0
+179323.69 fetch weather 0
+180224.49 fetch weather 0
+181125.29 fetch weather 0
+181391.09 fetch launches 0
+182026.79 fetch weather 0
+182927.59 fetch weather 0
+183828.39 fetch weather 0
+184729.19 fetch weather 0
+184994.99 fetch launches 0
+185630.69 fetch weather 0
+186240.01 light 15
+186531.49 fetch weather 0
+187432.29 fetch weather 0
+188333.09 fetch weather 0
+188598.89 fetch launches 0
+189234.59 fetch weather 0
+190135.39 fetch weather 0
+191036.19 fetch weather 0
+191936.99 fetch weather 0
+192202.79 fetch launches 0
+192838.49 fetch weather 0
+193739.29 fetch weather 0
+194440.09 fetch score
+194643.09 fetch weather 0
+195543.89 fetch weather 0
+195804.69 fetch launches 0
+196445.39 fetch weather 0
+197346.19 fetch weather 0
+198246.99 fetch weather 0
+199147.79 fetch weather 0
+199408.59 fetch launches 0
+200049.29 fetch weather 0
+200950.09 fetch weather 0
+201850.89 fetch weather 0
+202751.69 fetch weather 0
+203012.49 fetch launches 0
+203653.19 fetch weather 0
+204553.99 fetch weather 0
+205454.79 fetch weather 0
+206355.59 fetch weather 0
+206616.39 fetch launches 0
+207257.09 fetch weather 0
+208157.89 fetch weather 0
+209058.69 fetch weather 0
+209959.49 fetch weather 0
+210220.29 fetch launches 0
+210860.99 fetch weather 0
+211761.79 fetch weather 0
+212662.59 fetch weather 0
+213563.39 fetch weather 0
+213824.19 fetch launches 0
+214464.89 fetch weather 0
+215040.01 light 60
+215365.69 fetch weather 0
+216044.92 fetch orbit
+216045.83 fetch score
+216268.80 fetch weather 0
+217031.50 screen before 0f759037e53ba31d
+217041.50 screen map 1de75885a4c96e6f
+217051.50 screen map 29dd61198d163ee7
+217061.50 screen map 131ce2cb92f88f0b
+217071.50 screen map 0bbcffd8a9959630
+217081.50 screen map dd7ab5fb1539762c
+217091.50 screen map b7fc6545952e3093
+217101.50 screen map 8241f96680059a81
+217110.93 sound 11
+217111.50 screen map 5abdc236d7dcae10
+217121.50 screen map bbe065325b35b5ca
+217131.50 screen map c7504bdf325e532d
+217141.50 screen map c9f6f2906e6fadb9
+217151.50 screen map 598ee2c652b8711d
+217161.50 screen map 5b32a15ceca0b5b5
+217169.60 fetch weather 0
+217171.50 screen map 984be99248e4e521
+217181.50 screen map f05d012a6d6b6dc3
+217191.50 screen map 686194da5f58a7a0
+217201.50 screen map e4bc2e5522f11058
+217211.50 screen map 9612eb16eacb8adc
+217221.50 screen map 309d497feb4c57b0
+217231.50 screen map a80bd5748e9462bf
+217241.50 screen map abe94edbe7ddc0e9
+217251.50 screen map 5bed6d213fea1688
+217261.50 screen map eb771debcab1ce40
+217271.50 screen map 622ecd4757d149a4
+217281.50 screen map c2e41244c0ebe0bc
+217291.50 screen map 8b0adbf787b02931
+217301.50 screen map 639c88f5b21c3c4b
+217311.50 screen map f08061de644b4df3
+217321.50 screen map dfef94ee9799a4f4
+217331.50 screen map d17d26c447fa85d8
+217341.50 screen map 76dd0962a34450bc
+217350.93 sound 12
+217351.50 screen map 3f229130f8ebc693
+217361.50 screen map be588c7965e383fe
+217371.50 screen map 900e4ff42d569428
+217381.50 screen map b7011f42a9a58573
+217391.50 screen map 71c172d6f276558d
+217401.50 screen map 040299b0ac5da9b3
+217411.50 screen map 28c9be5799525b13
+217421.50 screen map c309065c09c59c5b
+217425.40 fetch launches 0
+217431.50 screen map 7cf7f43534f4d7c7
+217441.50 screen map 32b070a01f4acdfb
+217451.50 screen map b558b1314678b844
+217461.50 screen map 98d46af4a30426c0
+217471.50 screen map f1e64efc109489ff
+217481.50 screen map 43ef9a2570e1ae7e
+217491.50 screen map 6f8cb89f6db1d24b
+217501.50 screen map dac3868516c6be67
+217511.50 screen map d0871a9428f5018a
+217521.50 screen map 4d2c48ba4a677f4e
+217531.50 screen map 346d1d6b6db4b907
+217541.50 screen map 9d73bcea472e6e5d
+217551.50 screen map c62d0f981e5c8502
+217561.50 screen map 7d4b63bc14302a8f
+217571.50 screen map 8c8eb5ba33ba507b
+217581.50 screen map 92aaea8e792a87f8
+217591.50 screen map b2fee3f6ef2423a9
+217601.50 screen map 6e6a6b736fd47444
+217611.50 screen map 12dfd550020cd9e3
+217621.50 screen map d04a9d59de40aedb
+217631.50 screen map cf44e62e2a307da7
+217641.50 screen map 601c009073adab7a
+217651.50 screen map cbde4af1a2f353cf
+217661.50 screen map e16658eb9d69404b
+217671.50 screen map 0cd87ed80b42c0e8
+217681.50 screen map ea45533e48df8f6e
+217691.50 screen map 1e7c106a3aec0d83
+217701.50 screen map ae432fce3dbe3129
+217711.50 screen map beb084d80a31d965
+217721.50 screen map cc69b8247bce0b76
+217731.50 screen map 3a1cd61959f6632d
+217741.50 screen map 097b7758b87a0a51
+217751.50 screen map e7059dc22c64c293
+217761.50 screen map f92ea87b8412edfe
+217771.50 screen map f1c83e3be8e8d7fb
+217781.50 screen map cc759bf18b28c872
+217791.50 screen map 469bbbeaee61c019
+217801.50 screen map 4d51c7cca44c89dc
+217811.50 screen map aab306c879d82e68
+217821.50 screen map a5cb21f1764b3668
+217831.50 screen map a5cb21f1764b3668
+217841.50 screen map 045bc1285b154d28
+217851.50 screen map 9d5b2dd5bb739408
+217861.50 screen map 2f58ed3daf6b2d9b
+217871.50 screen map 02eb607524fa759b
+217881.50 screen map 7cfc994da823d9bb
+217891.50 screen map 7ab2e342b878f5b8
+217901.50 screen map a2abbbc7893365b8
+217911.50 screen map a2abbbc7893365b8
+217921.50 screen map f72dd3199e5af30f
+217931.50 screen map 0f0f1bd42cf27508
+218072.48 fetch weather 0
+218973.28 fetch weather 0
+219874.08 fetch weather 0
+220774.88 fetch weather 0
+221030.68 fetch launches 0
+221676.38 fetch weather 0
+222577.18 fetch weather 0
+223477.98 fetch weather 0
+224378.78 fetch weather 0
+224634.58 fetch launches 0
+225280.28 fetch weather 0
+226181.08 fetch weather 0
+227081.88 fetch weather 0
+227982.68 fetch weather 0
+228238.48 fetch launches 0
+228884.18 fetch weather 0
+229784.98 fetch weather 0
+230685.78 fetch weather 0
+231586.58 fetch weather 0
+231842.38 fetch launches 0
+232488.08 fetch weather 0
+233388.88 fetch weather 0
+234289.68 fetch weather 0
+235190.48 fetch weather 0
+235446.28 fetch launches 0
+236091.98 fetch weather 0
+236992.78 fetch weather 0
+237648.58 fetch score
+237894.18 fetch weather 0
+238794.98 fetch weather 0
+239050.78 fetch launches 0
+239698.81 fetch weather 0
+240599.61 fetch weather 0
+241500.41 fetch weather 0
+242401.21 fetch weather 0
+242652.01 fetch launches 0
+243302.71 fetch weather 0
+244203.51 fetch weather 0
+245104.31 fetch weather 0
+246005.11 fetch weather 0
+246255.91 fetch launches 0
+246732.50 screen next 5ee3638d4aaf616b
+246907.61 fetch weather 0
+247808.41 fetch weather 0
+248709.21 fetch weather 0
+249610.01 fetch weather 0
+249860.81 fetch launches 0
+250511.51 fetch weather 0
+251412.31 fetch weather 0
+252313.11 fetch weather 0
+253213.91 fetch weather 0
+253464.71 fetch launches 0
+254115.41 fetch weather 0
+255016.21 fetch weather 0
+255917.01 fetch weather 0
+256817.81 fetch weather 0
+257068.61 fetch launches 0
+257719.31 fetch weather 0
+258620.11 fetch weather 0
+259249.35 fetch orbit
+259250.25 fetch score
+259523.18 fetch weather 0
+260423.98 fetch weather 0
+260669.78 fetch launches 0
+261325.48 fetch weather 0
+262226.28 fetch weather 0
+263127.08 fetch weather 0
+264027.88 fetch weather 0
+264273.68 fetch launches 0
+264929.38 fetch weather 0
+265830.18 fetch weather 0
+266730.98 fetch weather 0
+267631.78 fetch weather 0
+267877.58 fetch launches 0
+268533.28 fetch weather 0
+269434.08 fetch weather 0
+270334.88 fetch weather 0
+271235.68 fetch weather 0
+271481.48 fetch launches 0
+272137.18 fetch weather 0
+272640.00 light 15
+273037.98 fetch weather 0
+273938.78 fetch weather 0
+274839.58 fetch weather 0
+275085.38 fetch launches 0
+275533.50 screen next dd7925d6a71d795c
+275744.08 fetch weather 0
+276644.88 fetch weather 0
+277545.68 fetch weather 0
+278446.48 fetch weather 0
+278687.28 fetch launches 0
+279347.98 fetch weather 0
+280248.78 fetch weather 0
+280856.97 fetch score
+281152.57 fetch weather 0
+282053.37 fetch weather 0
+282289.17 fetch launches 0
+282954.87 fetch weather 0
+283855.67 fetch weather 0
+284756.47 fetch weather 0
+285657.27 fetch weather 0
+285893.07 fetch launches 0
+286558.77 fetch weather 0
+287459.57 fetch weather 0
+288360.37 fetch weather 0
+289261.17 fetch weather 0
+289496.97 fetch launches 0
+290162.67 fetch weather 0
+291063.47 fetch weather 0
+291964.27 fetch weather 0
+292865.07 fetch weather 0
+293100.87 fetch launches 0
+293766.57 fetch weather 0
+294667.37 fetch weather 0
+295568.17 fetch weather 0
+296468.97 fetch weather 0
+296704.77 fetch launches 0
+297370.47 fetch weather 0
+298271.27 fetch weather 0
+299172.07 fetch weather 0
+300072.87 fetch weather 0
+300308.67 fetch launches 0
+300718.00 sound 11
+300718.00 light 60
+300958.00 sound 12
+300974.37 fetch weather 0
+301304.00 light 15
+301440.00 light 60
+301877.56 fetch weather 0
+302456.79 fetch orbit
+302457.69 fetch score
+302780.65 fetch weather 0
+303681.45 fetch weather 0
+303912.25 fetch launches 0
+304334.50 screen next 7c1125a2f435e44a
+304334.50 end
+== cloudy
+     0.00 join
+     0.00 light 60
+     4.44 fetch weather 0
+     5.24 fetch orbit
+     6.14 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     6.14 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     6.14 fetch launches 0
+     6.50 screen start a9952ccab80095ed
+     6.84 fetch score
+    27.50 screen ready ee187106769029f4
+   907.76 fetch weather 0
+  1808.56 fetch weather 0
+  2709.36 fetch weather 0
+  3610.16 fetch weather 0
+  3610.96 fetch launches 0
+  4511.66 fetch weather 0
+  5412.46 fetch weather 0
+  6313.26 fetch weather 0
+  7214.06 fetch weather 0
+  7214.86 fetch launches 0
+  8115.56 fetch weather 0
+  9016.36 fetch weather 0
+  9917.16 fetch weather 0
+ 10817.96 fetch weather 0
+ 10818.76 fetch launches 0
+ 11719.46 fetch weather 0
+ 12620.26 fetch weather 0
+ 13440.01 light 15
+ 13521.06 fetch weather 0
+ 14421.86 fetch weather 0
+ 14422.66 fetch launches 0
+ 15323.36 fetch weather 0
+ 16224.16 fetch weather 0
+ 17124.96 fetch weather 0
+ 18025.76 fetch weather 0
+ 18026.56 fetch launches 0
+ 18927.26 fetch weather 0
+ 19828.06 fetch weather 0
+ 20728.86 fetch weather 0
+ 21612.04 fetch score
+ 21627.65 fetch launches 0
+ 21633.35 fetch weather 0
+ 22534.15 fetch weather 0
+ 23434.94 fetch weather 0
+ 24335.74 fetch weather 0
+ 25231.54 fetch launches 0
+ 25237.24 fetch weather 0
+ 26138.04 fetch weather 0
+ 27038.85 fetch weather 0
+ 27939.65 fetch weather 0
+ 28835.44 fetch launches 0
+ 28841.15 fetch weather 0
+ 29741.94 fetch weather 0
+ 30642.74 fetch weather 0
+ 31543.54 fetch weather 0
+ 32439.35 fetch launches 0
+ 32445.04 fetch weather 0
+ 33345.85 fetch weather 0
+ 34246.64 fetch weather 0
+ 35147.44 fetch weather 0
+ 36043.25 fetch launches 0
+ 36048.94 fetch weather 0
+ 36949.75 fetch weather 0
+ 37850.54 fetch weather 0
+ 38751.35 fetch weather 0
+ 39647.14 fetch launches 0
+ 39652.85 fetch weather 0
+ 40553.64 fetch weather 0
+ 41454.44 fetch weather 0
+ 42240.01 light 60
+ 42355.25 fetch weather 0
+ 43216.86 fetch orbit
+ 43217.76 fetch score
+ 43250.74 fetch launches 0
+ 43256.44 fetch weather 0
+ 43852.24 fetch launches 0
+ 44157.94 fetch weather 0
+ 44453.74 fetch launches 0
+ 45054.44 fetch launches 0
+ 45060.14 fetch weather 0
+ 45655.94 fetch launches 0
+ 45961.64 fetch weather 0
+ 46257.44 fetch launches 0
+ 46858.14 fetch launches 0
+ 46863.84 fetch weather 0
+ 47459.64 fetch launches 0
+ 47765.34 fetch weather 0
+ 48061.14 fetch launches 0
+ 48666.84 fetch weather 0
+ 49567.64 fetch weather 0
+ 50468.44 fetch weather 0
+ 51369.24 fetch weather 0
+ 51665.04 fetch launches 0
+ 52270.74 fetch weather 0
+ 53171.54 fetch weather 0
+ 54072.34 fetch weather 0
+ 54973.14 fetch weather 0
+ 55268.94 fetch launches 0
+ 55874.64 fetch weather 0
+ 56775.44 fetch weather 0
+ 57676.24 fetch weather 0
+ 58577.04 fetch weather 0
+ 58872.84 fetch launches 0
+ 59478.54 fetch weather 0
+ 60379.34 fetch weather 0
+ 61280.14 fetch weather 0
+ 62180.94 fetch weather 0
+ 62476.74 fetch launches 0
+ 63082.44 fetch weather 0
+ 63983.24 fetch weather 0
+ 64819.04 fetch score
+ 64886.95 fetch weather 0
+ 65787.75 fetch weather 0
+ 66078.55 fetch launches 0
+ 66689.25 fetch weather 0
+ 67590.05 fetch weather 0
+ 68490.85 fetch weather 0
+ 69391.65 fetch weather 0
+ 69682.45 fetch launches 0
+ 70293.15 fetch weather 0
+ 71193.95 fetch weather 0
+ 72094.75 fetch weather 0
+ 72995.55 fetch weather 0
+ 73286.35 fetch launches 0
+ 73897.05 fetch weather 0
+ 74797.85 fetch weather 0
+ 75698.65 fetch weather 0
+ 76599.45 fetch weather 0
+ 76890.25 fetch launches 0
+ 77500.95 fetch weather 0
+ 78401.75 fetch weather 0
+ 79302.55 fetch weather 0
+ 80203.35 fetch weather 0
+ 80494.15 fetch launches 0
+ 81104.85 fetch weather 0
+ 82005.65 fetch weather 0
+ 82906.45 fetch weather 0
+ 83807.25 fetch weather 0
+ 84098.05 fetch launches 0
+ 84708.75 fetch weather 0
+ 85609.55 fetch weather 0
+ 86423.79 fetch orbit
+ 86424.69 fetch score
+ 86512.60 fetch weather 0
+ 87413.40 fetch weather 0
+ 87699.20 fetch launches 0
+ 88314.90 fetch weather 0
+ 89215.70 fetch weather 0
+ 90116.50 fetch weather 0
+ 91017.30 fetch weather 0
+ 91303.10 fetch launches 0
+ 91918.80 fetch weather 0
+ 92819.60 fetch weather 0
+ 93720.40 fetch weather 0
+ 94621.20 fetch weather 0
+ 94907.00 fetch launches 0
+ 95522.70 fetch weather 0
+ 96423.50 fetch weather 0
+ 97324.30 fetch weather 0
+ 98225.10 fetch weather 0
+ 98510.90 fetch launches 0
+ 99126.60 fetch weather 0
+ 99840.01 light 15
+100027.40 fetch weather 0
+100928.20 fetch weather 0
+101829.00 fetch weather 0
+102114.80 fetch launches 0
+102730.50 fetch weather 0
+103631.30 fetch weather 0
+104532.10 fetch weather 0
+105432.90 fetch weather 0
+105718.70 fetch launches 0
+106334.40 fetch weather 0
+107235.20 fetch weather 0
+108026.00 fetch score
+108138.99 fetch weather 0
+109039.79 fetch weather 0
+109320.59 fetch launches 0
+109941.29 fetch weather 0
+110842.09 fetch weather 0
+111742.89 fetch weather 0
+112643.69 fetch weather 0
+112924.49 fetch launches 0
+113545.19 fetch weather 0
+114445.99 fetch weather 0
+115346.79 fetch weather 0
+116247.59 fetch weather 0
+116528.39 fetch launches 0
+117149.09 fetch weather 0
+118049.89 fetch weather 0
+118950.69 fetch weather 0
+119851.49 fetch weather 0
+120132.29 fetch launches 0
+120752.99 fetch weather 0
+121653.79 fetch weather 0
+122554.59 fetch weather 0
+123455.39 fetch weather 0
+123736.19 fetch launches 0
+124356.89 fetch weather 0
+125257.69 fetch weather 0
+126158.49 fetch weather 0
+127059.29 fetch weather 0
+127340.09 fetch launches 0
+127960.79 fetch weather 0
+128640.01 light 60
+128861.59 fetch weather 0
+129630.83 fetch orbit
+129631.73 fetch score
+129764.70 fetch weather 0
+130665.50 fetch weather 0
+130941.30 fetch launches 0
+131567.00 fetch weather 0
+132467.80 fetch weather 0
+133368.60 fetch weather 0
+134269.40 fetch weather 0
+134545.20 fetch launches 0
+135170.90 fetch weather 0
+136071.70 fetch weather 0
+136972.50 fetch weather 0
+137873.30 fetch weather 0
+138149.10 fetch launches 0
+138774.80 fetch weather 0
+139675.60 fetch weather 0
+140576.40 fetch weather 0
+141477.20 fetch weather 0
+141753.00 fetch launches 0
+142378.70 fetch weather 0
+143279.50 fetch weather 0
+144180.30 fetch weather 0
+145081.10 fetch weather 0
+145356.90 fetch launches 0
+145982.60 fetch weather 0
+146883.40 fetch weather 0
+147784.20 fetch weather 0
+148685.00 fetch weather 0
+148960.80 fetch launches 0
+149586.50 fetch weather 0
+150487.30 fetch weather 0
+151233.10 fetch score
+151391.02 fetch weather 0
+152291.82 fetch weather 0
+152562.62 fetch launches 0
+153193.32 fetch weather 0
+154094.12 fetch weather 0
+154994.92 fetch weather 0
+155895.72 fetch weather 0
+156166.52 fetch launches 0
+156797.22 fetch weather 0
+157698.02 fetch weather 0
+158598.82 fetch weather 0
+159499.62 fetch weather 0
+159770.42 fetch launches 0
+160401.12 fetch weather 0
+161301.92 fetch weather 0
+162202.72 fetch weather 0
+163103.52 fetch weather 0
+163374.32 fetch launches 0
+164005.02 fetch weather 0
+164905.82 fetch weather 0
+165806.62 fetch weather 0
+166707.42 fetch weather 0
+166978.22 fetch launches 0
+167608.92 fetch weather 0
+168509.72 fetch weather 0
+169410.52 fetch weather 0
+170311.32 fetch weather 0
+170582.12 fetch launches 0
+171212.82 fetch weather 0
+172113.62 fetch weather 0
+172837.86 fetch orbit
+172838.76 fetch score
+173016.69 fetch weather 0
+173917.49 fetch weather 0
+174183.29 fetch launches 0
+174818.99 fetch weather 0
+175719.79 fetch weather 0
+176620.59 fetch weather 0
+177521.39 fetch weather 0
+177787.19 fetch launches 0
+178422.89 fetch weather 0
+179323.69 fetch weather 0
+180224.49 fetch weather 0
+181125.29 fetch weather 0
+181391.09 fetch launches 0
+182026.79 fetch weather 0
+182927.59 fetch weather 0
+183828.39 fetch weather 0
+184729.19 fetch weather 0
+184994.99 fetch launches 0
+185630.69 fetch weather 0
+186240.01 light 15
+186531.49 fetch weather 0
+187432.29 fetch weather 0
+188333.09 fetch weather 0
+188598.89 fetch launches 0
+189234.59 fetch weather 0
+190135.39 fetch weather 0
+191036.19 fetch weather 0
+191936.99 fetch weather 0
+192202.79 fetch launches 0
+192838.49 fetch weather 0
+193739.29 fetch weather 0
+194440.09 fetch score
+194643.09 fetch weather 0
+195543.89 fetch weather 0
+195804.69 fetch launches 0
+196445.39 fetch weather 0
+197346.19 fetch weather 0
+198246.99 fetch weather 0
+199147.79 fetch weather 0
+199408.59 fetch launches 0
+200049.29 fetch weather 0
+200950.09 fetch weather 0
+201850.89 fetch weather 0
+202751.69 fetch weather 0
+203012.49 fetch launches 0
+203653.19 fetch weather 0
+204553.99 fetch weather 0
+205454.79 fetch weather 0
+206355.59 fetch weather 0
+206616.39 fetch launches 0
+207257.09 fetch weather 0
+208157.89 fetch weather 0
+209058.69 fetch weather 0
+209959.49 fetch weather 0
+210220.29 fetch launches 0
+210860.99 fetch weather 0
+211761.79 fetch weather 0
+212662.59 fetch weather 0
+213563.39 fetch weather 0
+213824.19 fetch launches 0
+214464.89 fetch weather 0
+215040.01 light 60
+215365.69 fetch weather 0
+216044.92 fetch orbit
+216045.83 fetch score
+216268.80 fetch weather 0
+216511.50 screen cloudy bbca9e42dfc4e28c
+216542.50 screen map b5f975b4e1a2071b
+216573.50 screen map b2baaac5265596e1
+216604.50 screen map 90424c12b97861bd
+216635.50 screen map b33aa6f9d0618506
+216666.50 screen map ea27867ad1dbe765
+216697.50 screen map e6da3c7ffbb0536f
+216728.50 screen map 0249512c237676bb
+216759.50 screen map 73113bc83f7d9611
+216790.50 screen map 350b0dcd78a7f9f2
+216821.50 screen map c59636aa0b628db9
+216852.50 screen map af8399fdb4c2a7b4
+216883.50 screen map 45a16a5d79d6333f
+216914.50 screen map bfa289b60e8e0538
+216945.50 screen map 1cf1fd5ca9798354
+216976.50 screen map 7f0eb73b57cd3b4c
+217007.50 screen map d8c73884492b8a1e
+217038.50 screen map 70149f791c83bfd5
+217069.50 screen map 869ebe4ba5edc570
+217100.50 screen map f66842baf7c5fcfe
+217131.50 screen map 80628ad1c83bf625
+217162.50 screen map 687f511310d702df
+217169.60 fetch weather 0
+217193.50 screen map 1e73ffaeeb94607b
+217224.50 screen map 9f95d0b55c4db5ae
+217255.50 screen map 836b743a249281b5
+217286.50 screen map 52cd72c97492b64f
+217317.50 screen map e2a9242398a338da
+217348.50 screen map 582484cc24eef73e
+217379.50 screen map 7602719501fb7b03
+217410.50 screen map 4c9554655896deb2
+217425.40 fetch launches 0
+217441.50 screen map d5c47330db745997
+217441.50 end
+== allcloud
+     0.00 join
+     0.00 light 60
+     4.44 fetch weather 0
+     5.24 fetch orbit
+     6.14 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     6.14 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     6.14 fetch launches 0
+     6.50 screen start a9952ccab80095ed
+     6.84 fetch score
+    27.50 screen ready ee187106769029f4
+   907.76 fetch weather 0
+  1808.56 fetch weather 0
+  2709.36 fetch weather 0
+  3610.16 fetch weather 0
+  3610.96 fetch launches 0
+  4511.66 fetch weather 0
+  5412.46 fetch weather 0
+  6313.26 fetch weather 0
+  7214.06 fetch weather 0
+  7214.86 fetch launches 0
+  8115.56 fetch weather 0
+  9016.36 fetch weather 0
+  9917.16 fetch weather 0
+ 10817.96 fetch weather 0
+ 10818.76 fetch launches 0
+ 11719.46 fetch weather 0
+ 12620.26 fetch weather 0
+ 13440.01 light 15
+ 13521.06 fetch weather 0
+ 14421.86 fetch weather 0
+ 14422.66 fetch launches 0
+ 15323.36 fetch weather 0
+ 16224.16 fetch weather 0
+ 17124.96 fetch weather 0
+ 18025.76 fetch weather 0
+ 18026.56 fetch launches 0
+ 18927.26 fetch weather 0
+ 19828.06 fetch weather 0
+ 20728.86 fetch weather 0
+ 21612.04 fetch score
+ 21627.65 fetch launches 0
+ 21633.35 fetch weather 0
+ 22534.15 fetch weather 0
+ 23434.94 fetch weather 0
+ 24335.74 fetch weather 0
+ 25231.54 fetch launches 0
+ 25237.24 fetch weather 0
+ 26138.04 fetch weather 0
+ 27038.85 fetch weather 0
+ 27939.65 fetch weather 0
+ 28835.44 fetch launches 0
+ 28841.15 fetch weather 0
+ 29741.94 fetch weather 0
+ 30642.74 fetch weather 0
+ 31543.54 fetch weather 0
+ 32439.35 fetch launches 0
+ 32445.04 fetch weather 0
+ 33345.85 fetch weather 0
+ 34246.64 fetch weather 0
+ 35147.44 fetch weather 0
+ 36043.25 fetch launches 0
+ 36048.94 fetch weather 0
+ 36949.75 fetch weather 0
+ 37850.54 fetch weather 0
+ 38751.35 fetch weather 0
+ 39647.14 fetch launches 0
+ 39652.85 fetch weather 0
+ 40553.64 fetch weather 0
+ 41454.44 fetch weather 0
+ 42240.01 light 60
+ 42355.25 fetch weather 0
+ 43216.86 fetch orbit
+ 43217.76 fetch score
+ 43250.74 fetch launches 0
+ 43256.44 fetch weather 0
+ 43852.24 fetch launches 0
+ 44157.94 fetch weather 0
+ 44453.74 fetch launches 0
+ 45054.44 fetch launches 0
+ 45060.14 fetch weather 0
+ 45655.94 fetch launches 0
+ 45961.64 fetch weather 0
+ 46257.44 fetch launches 0
+ 46858.14 fetch launches 0
+ 46863.84 fetch weather 0
+ 47459.64 fetch launches 0
+ 47765.34 fetch weather 0
+ 48061.14 fetch launches 0
+ 48666.84 fetch weather 0
+ 49567.64 fetch weather 0
+ 50468.44 fetch weather 0
+ 51369.24 fetch weather 0
+ 51665.04 fetch launches 0
+ 52270.74 fetch weather 0
+ 53171.54 fetch weather 0
+ 54072.34 fetch weather 0
+ 54973.14 fetch weather 0
+ 55268.94 fetch launches 0
+ 55874.64 fetch weather 0
+ 56775.44 fetch weather 0
+ 57676.24 fetch weather 0
+ 58577.04 fetch weather 0
+ 58872.84 fetch launches 0
+ 59478.54 fetch weather 0
+ 60379.34 fetch weather 0
+ 61280.14 fetch weather 0
+ 62180.94 fetch weather 0
+ 62476.74 fetch launches 0
+ 63082.44 fetch weather 0
+ 63983.24 fetch weather 0
+ 64819.04 fetch score
+ 64886.95 fetch weather 0
+ 65787.75 fetch weather 0
+ 66078.55 fetch launches 0
+ 66689.25 fetch weather 0
+ 67590.05 fetch weather 0
+ 68490.85 fetch weather 0
+ 69391.65 fetch weather 0
+ 69682.45 fetch launches 0
+ 70293.15 fetch weather 0
+ 71193.95 fetch weather 0
+ 72094.75 fetch weather 0
+ 72995.55 fetch weather 0
+ 73286.35 fetch launches 0
+ 73897.05 fetch weather 0
+ 74797.85 fetch weather 0
+ 75698.65 fetch weather 0
+ 76599.45 fetch weather 0
+ 76890.25 fetch launches 0
+ 77500.95 fetch weather 0
+ 78401.75 fetch weather 0
+ 79302.55 fetch weather 0
+ 80203.35 fetch weather 0
+ 80494.15 fetch launches 0
+ 81104.85 fetch weather 0
+ 82005.65 fetch weather 0
+ 82906.45 fetch weather 0
+ 83807.25 fetch weather 0
+ 84098.05 fetch launches 0
+ 84708.75 fetch weather 0
+ 85609.55 fetch weather 0
+ 86423.79 fetch orbit
+ 86424.69 fetch score
+ 86512.60 fetch weather 0
+ 87413.40 fetch weather 0
+ 87699.20 fetch launches 0
+ 88314.90 fetch weather 0
+ 89215.70 fetch weather 0
+ 90116.50 fetch weather 0
+ 91017.30 fetch weather 0
+ 91303.10 fetch launches 0
+ 91918.80 fetch weather 0
+ 92819.60 fetch weather 0
+ 93720.40 fetch weather 0
+ 94621.20 fetch weather 0
+ 94907.00 fetch launches 0
+ 95522.70 fetch weather 0
+ 96423.50 fetch weather 0
+ 97324.30 fetch weather 0
+ 98225.10 fetch weather 0
+ 98510.90 fetch launches 0
+ 99126.60 fetch weather 0
+ 99840.01 light 15
+100027.40 fetch weather 0
+100928.20 fetch weather 0
+101829.00 fetch weather 0
+102114.80 fetch launches 0
+102730.50 fetch weather 0
+103631.30 fetch weather 0
+104532.10 fetch weather 0
+105432.90 fetch weather 0
+105718.70 fetch launches 0
+106334.40 fetch weather 0
+107235.20 fetch weather 0
+108026.00 fetch score
+108138.99 fetch weather 0
+109039.79 fetch weather 0
+109320.59 fetch launches 0
+109941.29 fetch weather 0
+110842.09 fetch weather 0
+111742.89 fetch weather 0
+112643.69 fetch weather 0
+112924.49 fetch launches 0
+113545.19 fetch weather 0
+114445.99 fetch weather 0
+115346.79 fetch weather 0
+116247.59 fetch weather 0
+116528.39 fetch launches 0
+117149.09 fetch weather 0
+118049.89 fetch weather 0
+118950.69 fetch weather 0
+119851.49 fetch weather 0
+120132.29 fetch launches 0
+120752.99 fetch weather 0
+121653.79 fetch weather 0
+122554.59 fetch weather 0
+123455.39 fetch weather 0
+123736.19 fetch launches 0
+124356.89 fetch weather 0
+125257.69 fetch weather 0
+126158.49 fetch weather 0
+127059.29 fetch weather 0
+127340.09 fetch launches 0
+127960.79 fetch weather 0
+128640.01 light 60
+128861.59 fetch weather 0
+129630.83 fetch orbit
+129631.73 fetch score
+129764.70 fetch weather 0
+130665.50 fetch weather 0
+130941.30 fetch launches 0
+131567.00 fetch weather 0
+132467.80 fetch weather 0
+133368.60 fetch weather 0
+134269.40 fetch weather 0
+134545.20 fetch launches 0
+135170.90 fetch weather 0
+136071.70 fetch weather 0
+136972.50 fetch weather 0
+137873.30 fetch weather 0
+138149.10 fetch launches 0
+138774.80 fetch weather 0
+139675.60 fetch weather 0
+140576.40 fetch weather 0
+141477.20 fetch weather 0
+141753.00 fetch launches 0
+142378.70 fetch weather 0
+143279.50 fetch weather 0
+144180.30 fetch weather 0
+145081.10 fetch weather 0
+145356.90 fetch launches 0
+145982.60 fetch weather 0
+146883.40 fetch weather 0
+147784.20 fetch weather 0
+148685.00 fetch weather 0
+148960.80 fetch launches 0
+149586.50 fetch weather 0
+150487.30 fetch weather 0
+151233.10 fetch score
+151391.02 fetch weather 0
+152291.82 fetch weather 0
+152562.62 fetch launches 0
+153193.32 fetch weather 0
+154094.12 fetch weather 0
+154994.92 fetch weather 0
+155895.72 fetch weather 0
+156166.52 fetch launches 0
+156797.22 fetch weather 0
+157698.02 fetch weather 0
+158598.82 fetch weather 0
+159499.62 fetch weather 0
+159770.42 fetch launches 0
+160401.12 fetch weather 0
+161301.92 fetch weather 0
+162202.72 fetch weather 0
+163103.52 fetch weather 0
+163374.32 fetch launches 0
+164005.02 fetch weather 0
+164905.82 fetch weather 0
+165806.62 fetch weather 0
+166707.42 fetch weather 0
+166978.22 fetch launches 0
+167608.92 fetch weather 0
+168509.72 fetch weather 0
+169410.52 fetch weather 0
+170311.32 fetch weather 0
+170582.12 fetch launches 0
+171212.82 fetch weather 0
+172113.62 fetch weather 0
+172837.86 fetch orbit
+172838.76 fetch score
+173016.69 fetch weather 0
+173917.49 fetch weather 0
+174183.29 fetch launches 0
+174818.99 fetch weather 0
+175719.79 fetch weather 0
+176620.59 fetch weather 0
+177521.39 fetch weather 0
+177787.19 fetch launches 0
+178422.89 fetch weather 0
+179323.69 fetch weather 0
+180224.49 fetch weather 0
+181125.29 fetch weather 0
+181391.09 fetch launches 0
+182026.79 fetch weather 0
+182927.59 fetch weather 0
+183828.39 fetch weather 0
+184729.19 fetch weather 0
+184994.99 fetch launches 0
+185630.69 fetch weather 0
+186240.01 light 15
+186531.49 fetch weather 0
+187432.29 fetch weather 0
+188333.09 fetch weather 0
+188598.89 fetch launches 0
+189234.59 fetch weather 0
+190135.39 fetch weather 0
+191036.19 fetch weather 0
+191936.99 fetch weather 0
+192202.79 fetch launches 0
+192838.49 fetch weather 0
+193739.29 fetch weather 0
+194440.09 fetch score
+194643.09 fetch weather 0
+195543.89 fetch weather 0
+195804.69 fetch launches 0
+196445.39 fetch weather 0
+197346.19 fetch weather 0
+198246.99 fetch weather 0
+199147.79 fetch weather 0
+199408.59 fetch launches 0
+200049.29 fetch weather 0
+200950.09 fetch weather 0
+201850.89 fetch weather 0
+202751.69 fetch weather 0
+203012.49 fetch launches 0
+203653.19 fetch weather 0
+204553.99 fetch weather 0
+205454.79 fetch weather 0
+206355.59 fetch weather 0
+206616.39 fetch launches 0
+207257.09 fetch weather 0
+208157.89 fetch weather 0
+209058.69 fetch weather 0
+209959.49 fetch weather 0
+210220.29 fetch launches 0
+210860.99 fetch weather 0
+211761.79 fetch weather 0
+212662.59 fetch weather 0
+213563.39 fetch weather 0
+213824.19 fetch launches 0
+214464.89 fetch weather 0
+215040.01 light 60
+215365.69 fetch weather 0
+216044.92 fetch orbit
+216045.83 fetch score
+216268.80 fetch weather 0
+216511.50 screen cloudy bbca9e42dfc4e28c
+216542.50 screen map b5f975b4e1a2071b
+216573.50 screen map b2baaac5265596e1
+216604.50 screen map 90424c12b97861bd
+216635.50 screen map b33aa6f9d0618506
+216666.50 screen map ea27867ad1dbe765
+216697.50 screen map e6da3c7ffbb0536f
+216728.50 screen map 0249512c237676bb
+216759.50 screen map 73113bc83f7d9611
+216790.50 screen map 350b0dcd78a7f9f2
+216821.50 screen map c59636aa0b628db9
+216852.50 screen map af8399fdb4c2a7b4
+216883.50 screen map 45a16a5d79d6333f
+216914.50 screen map bfa289b60e8e0538
+216945.50 screen map 1cf1fd5ca9798354
+216976.50 screen map 7f0eb73b57cd3b4c
+217007.50 screen map d8c73884492b8a1e
+217038.50 screen map 70149f791c83bfd5
+217069.50 screen map 869ebe4ba5edc570
+217100.50 screen map f66842baf7c5fcfe
+217110.93 sound 11
+217131.50 screen map 80628ad1c83bf625
+217162.50 screen map 687f511310d702df
+217169.60 fetch weather 0
+217193.50 screen map 1e73ffaeeb94607b
+217224.50 screen map 9f95d0b55c4db5ae
+217255.50 screen map 836b743a249281b5
+217286.50 screen map 52cd72c97492b64f
+217317.50 screen map e2a9242398a338da
+217348.50 screen map 582484cc24eef73e
+217350.93 sound 12
+217379.50 screen map 7602719501fb7b03
+217410.50 screen map 4c9554655896deb2
+217425.40 fetch launches 0
+217441.50 screen map d5c47330db745997
+217441.50 end
+== alarm
+     0.00 join
+     0.00 light 60
+     4.44 fetch weather 0
+     5.24 fetch orbit
+     6.14 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     6.14 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     6.14 fetch launches 0
+     6.50 screen start a9952ccab80095ed
+     6.84 fetch score
+    27.50 screen ready ee187106769029f4
+    28.50 screen set 0ef8beef1d645b0b
+   240.00 alarm 5
+   240.00 saved alarm=00121403050201
+   243.50 screen rings 97cd96dde977d57b
+   245.50 screen flash c8cad411e2b4eab1
+   360.00 alarm -1
+   376.50 screen stopped itself 6f137ce5c1fbb9d0
+   540.00 alarm 2
+   545.50 screen rings2 f9911e462cc24037
+   545.51 alarm -1
+   546.50 screen silenced 755fff1ca2206a38
+   547.50 screen tap works ca4f5af33648b77b
+   907.76 fetch weather 0
+  1808.56 fetch weather 0
+  2709.36 fetch weather 0
+  3610.16 fetch weather 0
+  3610.96 fetch launches 0
+  4511.66 fetch weather 0
+  5412.46 fetch weather 0
+  6313.26 fetch weather 0
+  7214.06 fetch weather 0
+  7214.86 fetch launches 0
+  8115.56 fetch weather 0
+  9016.36 fetch weather 0
+  9917.16 fetch weather 0
+ 10817.96 fetch weather 0
+ 10818.76 fetch launches 0
+ 11719.46 fetch weather 0
+ 12620.26 fetch weather 0
+ 13440.00 light 15
+ 13521.06 fetch weather 0
+ 14421.86 fetch weather 0
+ 14422.66 fetch launches 0
+ 15323.36 fetch weather 0
+ 16224.16 fetch weather 0
+ 17124.96 fetch weather 0
+ 18025.76 fetch weather 0
+ 18026.56 fetch launches 0
+ 18927.26 fetch weather 0
+ 19828.06 fetch weather 0
+ 20728.86 fetch weather 0
+ 21612.04 fetch score
+ 21627.65 fetch launches 0
+ 21633.35 fetch weather 0
+ 22534.15 fetch weather 0
+ 23434.94 fetch weather 0
+ 24335.74 fetch weather 0
+ 25231.54 fetch launches 0
+ 25237.24 fetch weather 0
+ 26138.04 fetch weather 0
+ 27038.85 fetch weather 0
+ 27939.65 fetch weather 0
+ 28835.44 fetch launches 0
+ 28841.15 fetch weather 0
+ 29741.94 fetch weather 0
+ 30642.74 fetch weather 0
+ 31543.54 fetch weather 0
+ 32439.35 fetch launches 0
+ 32445.04 fetch weather 0
+ 33345.85 fetch weather 0
+ 34246.64 fetch weather 0
+ 35147.44 fetch weather 0
+ 36043.25 fetch launches 0
+ 36048.94 fetch weather 0
+ 36949.75 fetch weather 0
+ 37850.54 fetch weather 0
+ 38751.35 fetch weather 0
+ 39647.14 fetch launches 0
+ 39652.85 fetch weather 0
+ 40553.64 fetch weather 0
+ 41454.44 fetch weather 0
+ 42240.00 light 60
+ 42355.25 fetch weather 0
+ 43216.86 fetch orbit
+ 43217.76 fetch score
+ 43250.74 fetch launches 0
+ 43256.44 fetch weather 0
+ 43852.24 fetch launches 0
+ 44157.94 fetch weather 0
+ 44453.74 fetch launches 0
+ 45054.44 fetch launches 0
+ 45060.14 fetch weather 0
+ 45655.94 fetch launches 0
+ 45961.64 fetch weather 0
+ 46257.44 fetch launches 0
+ 46858.14 fetch launches 0
+ 46863.84 fetch weather 0
+ 47459.64 fetch launches 0
+ 47765.34 fetch weather 0
+ 48061.14 fetch launches 0
+ 48666.84 fetch weather 0
+ 49567.64 fetch weather 0
+ 50468.44 fetch weather 0
+ 51369.24 fetch weather 0
+ 51665.04 fetch launches 0
+ 52270.74 fetch weather 0
+ 53171.54 fetch weather 0
+ 54072.34 fetch weather 0
+ 54973.14 fetch weather 0
+ 55268.94 fetch launches 0
+ 55874.64 fetch weather 0
+ 56775.44 fetch weather 0
+ 57676.24 fetch weather 0
+ 58577.04 fetch weather 0
+ 58872.84 fetch launches 0
+ 59478.54 fetch weather 0
+ 60379.34 fetch weather 0
+ 61280.14 fetch weather 0
+ 62180.94 fetch weather 0
+ 62476.74 fetch launches 0
+ 63082.44 fetch weather 0
+ 63983.24 fetch weather 0
+ 64819.04 fetch score
+ 64886.95 fetch weather 0
+ 65787.75 fetch weather 0
+ 66078.55 fetch launches 0
+ 66689.25 fetch weather 0
+ 67590.05 fetch weather 0
+ 68490.85 fetch weather 0
+ 69391.65 fetch weather 0
+ 69682.45 fetch launches 0
+ 70293.15 fetch weather 0
+ 71193.95 fetch weather 0
+ 72094.75 fetch weather 0
+ 72995.55 fetch weather 0
+ 73286.35 fetch launches 0
+ 73897.05 fetch weather 0
+ 74797.85 fetch weather 0
+ 75698.65 fetch weather 0
+ 76599.45 fetch weather 0
+ 76890.25 fetch launches 0
+ 77500.95 fetch weather 0
+ 78401.75 fetch weather 0
+ 79302.55 fetch weather 0
+ 80203.35 fetch weather 0
+ 80494.15 fetch launches 0
+ 81104.85 fetch weather 0
+ 82005.65 fetch weather 0
+ 82906.45 fetch weather 0
+ 83807.25 fetch weather 0
+ 84098.05 fetch launches 0
+ 84708.75 fetch weather 0
+ 85609.55 fetch weather 0
+ 86423.79 fetch orbit
+ 86424.69 fetch score
+ 86512.60 fetch weather 0
+ 86940.01 alarm 2
+ 86948.50 screen tomorrow 9b6106d2bab3b1f6
+ 86948.50 alarm -1
+ 86949.50 screen silenced by button 7097a97da820c486
+ 86954.61 light 20
+ 86955.50 screen then dims 7097a97da820c486
+ 86955.51 light 60
+ 87120.01 alarm 1
+ 87123.50 screen held through 866a2fcf7d18bb08
+ 87125.50 screen still rings 9952825653c51f0f
+ 87180.01 alarm -1
+ 87196.50 screen over 623fc01bc61fbab1
+ 87196.50 end
+== cycle
+     0.00 join
+     0.00 light 60
+     4.44 fetch weather 0
+     5.24 fetch orbit
+     6.14 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     6.14 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     6.14 fetch launches 0
+     6.50 screen start a9952ccab80095ed
+     6.84 fetch score
+    27.50 screen ready ee187106769029f4
+    31.50 screen cycling ee187106769029f4
+    35.50 screen cycling ee187106769029f4
+    39.50 screen cycling 30a7deb2fc9f2aad
+    43.50 screen cycling 30a7deb2fc9f2aad
+    47.50 screen cycling 213c6bb8ce0520c0
+    51.50 screen cycling 213c6bb8ce0520c0
+    55.50 screen cycling 6c9baf6dd5538c3e
+    59.50 screen cycling d1aa7f73b5bc4dee
+    63.50 screen cycling c33e038838b7e734
+    67.50 screen cycling d16475ac47994423
+    71.50 screen cycling d16475ac47994423
+    75.50 screen cycling fea895eabce07b2e
+    79.50 screen cycling fea895eabce07b2e
+    83.50 screen cycling b381a5ba14c256b5
+    87.50 screen cycling 25041abaa210ca71
+    91.50 screen cycling 997cc6dd9e2abf9e
+    95.50 screen cycling 45a440d046e0edac
+    99.50 screen cycling 45a440d046e0edac
+   103.50 screen cycling 7755a0ac688d0ac3
+   107.50 screen cycling 7755a0ac688d0ac3
+   111.50 screen cycling 9c4167ec63190b73
+   115.50 screen cycling 71d5b7679d9f21c6
+   119.50 screen cycling 71d5b7679d9f21c6
+   123.50 screen cycling 6b772eaae1732601
+   127.50 screen cycling 6b772eaae1732601
+   131.50 screen cycling 6d7278cc51e83704
+   135.50 screen cycling 6d7278cc51e83704
+   139.50 screen cycling 1395e85720b9f19a
+   143.50 screen cycling 1f90b23d3c813e73
+   147.50 screen cycling 1f90b23d3c813e73
+   151.50 screen cycling 116a755bdb9888a4
+   155.50 screen cycling 116a755bdb9888a4
+   159.50 screen cycling b5d62a1208cdda62
+   163.50 screen cycling 7cd6e52a7f90c8e7
+   167.50 screen cycling 887d5c0e7a4d87e1
+   171.50 screen cycling f0944d8b1c6a7b79
+   175.50 screen cycling f0944d8b1c6a7b79
+   179.50 screen cycling 8ad78d281bfcf0a6
+   183.50 screen cycling 2873008cf3e1ef4e
+   187.50 screen cycling 5b796e40f56dce93
+   190.50 screen after touch f5c06fc1eb1315b1
+   193.50 screen after touch f5c06fc1eb1315b1
+   196.50 screen after touch f5c06fc1eb1315b1
+   199.50 screen after touch 4fcc6261db87d43f
+   202.50 screen after touch f8ac55f3e30710d2
+   205.50 screen after touch a82a7a91914c3af2
+   208.50 screen after touch a82a7a91914c3af2
+   211.50 screen after touch a82a7a91914c3af2
+   214.50 screen after touch c4f99a53ef34dd1f
+   217.50 screen after touch c4f99a53ef34dd1f
+   220.50 screen after touch c7bf58c852fd7080
+   223.50 screen after touch c7bf58c852fd7080
+   226.50 screen after touch e0d95fbfe684464b
+   229.50 screen after touch 50595af69d5b186d
+   232.50 screen after touch 96c4b55c9f15da60
+   235.50 screen after touch 3563efb5ff7301a1
+   238.50 screen after touch 3563efb5ff7301a1
+   241.50 screen after touch fbc9ba8f9296d93a
+   244.50 screen after touch fbc9ba8f9296d93a
+   247.50 screen after touch 3f86bd11e6eb247d
+   250.50 screen two pages 7f9d313ab25006ae
+   253.50 screen two pages 7f9d313ab25006ae
+   256.50 screen two pages 7f9d313ab25006ae
+   259.50 screen two pages f013a8b52f04635a
+   262.50 screen two pages f013a8b52f04635a
+   265.50 screen two pages 7f9d313ab25006ae
+   268.50 screen two pages 7f9d313ab25006ae
+   271.50 screen two pages 7f9d313ab25006ae
+   274.50 screen two pages f013a8b52f04635a
+   277.50 screen two pages f013a8b52f04635a
+   280.50 screen two pages 7f9d313ab25006ae
+   283.50 screen two pages 7f9d313ab25006ae
+   286.50 screen two pages f013a8b52f04635a
+   289.50 screen two pages f013a8b52f04635a
+   292.50 screen two pages f013a8b52f04635a
+   295.50 screen two pages 7f9d313ab25006ae
+   298.50 screen two pages 7f9d313ab25006ae
+   301.50 screen two pages 8e690ab4f35c024b
+   304.50 screen two pages 8e690ab4f35c024b
+   307.50 screen two pages c16ba2ad9d275ea1
+   309.50 screen moved 3fedfb6b964e0a43
+   405.50 screen home 2 237092cb1f0478fa
+   405.50 end
+== tilt
+     0.00 join
+     0.00 light 60
+     4.44 fetch weather 0
+     5.24 fetch orbit
+     6.14 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     6.14 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     6.14 fetch launches 0
+     6.50 screen start a9952ccab80095ed
+     6.84 fetch score
+    27.50 screen ready ee187106769029f4
+    28.88 turn 3
+    28.88 saved turn=03
+    29.50 screen tilting ee187106769029f4
+    32.50 screen tilted ee187106769029f4
+    33.38 turn 2
+    33.38 saved turn=02
+    33.50 screen tilting ee187106769029f4
+    36.50 screen tilted ee187106769029f4
+    37.28 turn 1
+    37.28 saved turn=01
+    37.50 screen tilting ee187106769029f4
+    40.50 screen tilted ee187106769029f4
+    41.33 turn 0
+    41.33 saved turn=00
+    41.50 screen tilting ee187106769029f4
+    44.50 screen tilted 72f4ae924c61a1d4
+    45.50 screen tilting 72f4ae924c61a1d4
+    48.50 screen tilted 72f4ae924c61a1d4
+    49.50 screen tilting 72f4ae924c61a1d4
+    52.50 screen tilted 72f4ae924c61a1d4
+    53.33 turn 3
+    53.33 saved turn=03
+    53.50 screen tilting 72f4ae924c61a1d4
+    56.50 screen tilted 72f4ae924c61a1d4
+    57.50 screen tilting 72f4ae924c61a1d4
+    59.63 tilt restart
+    60.50 screen tilted 7755a0ac688d0ac3
+    61.50 screen tilting 7755a0ac688d0ac3
+    62.78 tilt restart
+    64.50 screen tilted 7755a0ac688d0ac3
+    65.93 tilt restart
+    69.08 tilt restart
+    72.23 tilt restart
+    75.38 tilt restart
+    95.33 turn 2
+    95.33 saved turn=02
+    98.50 screen back 7755a0ac688d0ac3
+    98.51 turn 3
+    98.51 saved turn=03
+    98.51 saved rmap=f5
+   100.50 screen taught 7755a0ac688d0ac3
+   107.50 screen remembered 7755a0ac688d0ac3
+   108.00 turn 0
+   108.00 saved turn=00
+   109.50 screen by hand 7755a0ac688d0ac3
+   109.50 sound 6
+   110.51 sound 7
+   111.50 end
+== offline
+     0.00 join
+     0.00 light 60
+     4.44 fetch weather 0
+     5.24 fetch orbit
+     6.14 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     6.14 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     6.14 fetch launches 0
+     6.50 screen start a9952ccab80095ed
+     6.84 fetch score
+    27.50 screen ready ee187106769029f4
+    28.50 screen offline ea9db255ec25a98a
+    29.50 screen offline page 30a7deb2fc9f2aad
+    30.50 screen offline page 213c6bb8ce0520c0
+    31.50 screen offline page 6c9baf6dd5538c3e
+    32.50 screen offline page 8b246df87a8c99c3
+    33.50 screen offline page b23022b364f8a0d9
+    34.50 screen offline page 6c109176130f35b4
+    35.50 screen offline page 81fe55619945cddb
+    36.50 screen offline page 1f3c626421c3f360
+    37.50 screen offline page 7b63c25632d7a36e
+    38.50 screen offline page a413d4295e61d240
+    39.50 screen offline page f222d620005bea41
+    40.50 screen offline page b2035fa3d2642320
+    41.50 screen offline page ea9db255ec25a98a
+  1842.50 screen offline later bf701cca351b5c0a
+  3643.50 screen offline later 10525f3cc316bc83
+  5444.50 screen offline later a55486036c4fed90
+  7245.50 screen offline later 6a488c7422da8b33
+  9046.50 screen offline later 4575d37487a458ff
+ 10847.50 screen offline later bed62d5e3d2cffdd
+ 12648.50 screen offline later 421588ec1445458f
+ 13440.01 light 15
+ 14449.50 screen offline later 1204d5d138e5d744
+ 16250.50 screen offline later 4cba607000e7e172
+ 18051.50 screen offline later efc285f81bb19a2b
+ 19852.50 screen offline later 4275131f4dc1e929
+ 21653.50 screen offline later ccd00f4c1fe7ff62
+ 21654.15 fetch weather 0
+ 21654.94 fetch launches 0
+ 21655.65 fetch score
+ 22556.24 fetch weather 0
+ 23457.04 fetch weather 0
+ 24357.85 fetch weather 0
+ 25258.65 fetch weather 0
+ 25259.44 fetch launches 0
+ 25354.50 screen back 21727bd766fbe522
+ 25354.51 light 60
+ 25385.50 screen days 8a76eea247e755f1
+ 25386.50 screen days page e7c7730a0c593544
+ 25387.50 screen days page 38511c9d666f67ea
+ 25388.50 screen days page 4628f40c1ab00d82
+ 25389.50 screen days page 4a5cc6e177be2e2e
+ 25390.50 screen days page d061ce8fd9d0a07e
+ 25391.50 screen days page 788e7d8b9552a38b
+ 25392.50 screen days page 9380d027dc0a17fb
+ 25393.50 screen days page 00d79c6684747d74
+ 25394.50 screen days page 1db3bbf1584f3af9
+ 25395.50 screen days page 1def3ed45c8e1187
+ 25396.50 screen days page 8d7a412092663e1e
+ 25397.50 screen days page 3df94b0aeeb356bc
+ 25398.50 screen days page 9b41768891dc4f23
+ 25429.50 screen days 0deb50853345a596
+ 25430.50 screen days page 51b118c4ea0e13cc
+ 25431.50 screen days page efaeede40e5ce8ba
+ 25432.50 screen days page 6cb41e07a915bbad
+ 25433.50 screen days page 7b0c9faa54884426
+ 25434.50 screen days page eeab173f41afa5a1
+ 25435.50 screen days page f6202adc8684a180
+ 25436.50 screen days page 74e0d9b32912dcec
+ 25437.50 screen days page d118d6eb0bbb89d7
+ 25438.50 screen days page b13c7cd1d232f1ba
+ 25439.50 screen days page 91a6ba883d04aff4
+ 25440.50 screen days page 86359194317b9098
+ 25441.50 screen days page 2aa7aa9738b6a727
+ 25442.50 screen days page 2b6e494787bce01d
+ 25473.50 screen days 938924d9a3b42759
+ 25474.50 screen days page 813b47bc0b3993d4
+ 25475.50 screen days page 61a07500abd0c20e
+ 25476.50 screen days page 0e3bc703e9c4f2f1
+ 25477.50 screen days page 243fa8e51c5ff911
+ 25478.50 screen days page 2b44558e7a3e8689
+ 25479.50 screen days page 25b4e42e515acce0
+ 25480.50 screen days page 78a82a5ec28ee288
+ 25481.50 screen days page 125028c714ee77a7
+ 25482.50 screen days page 84fc4766187f58c6
+ 25483.50 screen days page 24b6c18042f03bf8
+ 25484.50 screen days page bd039173b2ce8309
+ 25485.50 screen days page 81a52b16b20052af
+ 25486.50 screen days page 938924d9a3b42759
+ 25517.50 screen days 2650955b18016e30
+ 25518.50 screen days page 6cb38d333dd6e837
+ 25519.50 screen days page 956d2bc66afccac4
+ 25520.50 screen days page d253fdf5daa9f9bb
+ 25521.50 screen days page 4c9b4849f0c581d9
+ 25522.50 screen days page 8e73cbb5c2fafc7b
+ 25523.50 screen days page 1d73932fc925bc9a
+ 25524.50 screen days page 57ffaa5b2637b7f6
+ 25525.50 screen days page ea62cc5ea63c1001
+ 25526.50 screen days page 459651fd4d998e70
+ 25527.50 screen days page 033a5a2af522e62e
+ 25528.50 screen days page 5ac51a513b8a62b3
+ 25529.50 screen days page a0cd32e42a4d7140
+ 25530.50 screen days page 2650955b18016e30
+ 25560.01 light 15
+ 25561.50 screen days 4f2cbad6db86c120
+ 25561.61 light 60
+ 25562.50 screen days page 2c7d12220eb9b919
+ 25563.50 screen days page 130dea95a740c86f
+ 25564.50 screen days page 6418fbf03ba6ffde
+ 25565.50 screen days page 9084039873683360
+ 25566.50 screen days page 58a7db2e932f55de
+ 25567.50 screen days page 88cfb8cc7fde561b
+ 25568.50 screen days page 13de3db604e0d2bf
+ 25569.50 screen days page 9adad1060b230505
+ 25570.50 screen days page 02768e5a65d5f655
+ 25571.50 screen days page 83c991a398185fd3
+ 25572.50 screen days page d0def62c315a532a
+ 25573.50 screen days page 6d21c7272de45654
+ 25574.50 screen days page 02539eace80bb79a
+ 25605.50 screen days 4630f5b43411d3c7
+ 25606.50 screen days page fb07fa3b33a2dfaf
+ 25607.50 screen days page 4b10d5cbf0d3132a
+ 25608.50 screen days page 07a51e0230b1355d
+ 25609.50 screen days page 404dc1ec97363fe3
+ 25610.50 screen days page 7a68b2851728c2c9
+ 25611.50 screen days page b014c17a5864f3a0
+ 25612.50 screen days page 740f2752b1e395b0
+ 25613.50 screen days page 474465c9896b59ca
+ 25614.50 screen days page 9d814753b6029d20
+ 25615.50 screen days page ab0adbf7fc6c3384
+ 25616.50 screen days page 2d4845dd016f5cfd
+ 25617.50 screen days page b0425d262dbfe1f1
+ 25618.50 screen days page 16fa823321b980d9
+ 25648.01 light 15
+ 25649.50 screen days 224b53a711fdec4c
+ 25649.60 light 60
+ 25650.50 screen days page 89fd34437f461e20
+ 25651.50 screen days page 4bb93333c525fef3
+ 25652.50 screen days page 4df3fdec619e0f03
+ 25653.50 screen days page a99d64b216cd9b1d
+ 25654.50 screen days page e0d6b47c3e1e566f
+ 25655.50 screen days page 3ff8711306adb186
+ 25656.50 screen days page 33326b00d0f2c8da
+ 25657.50 screen days page f9999e97767ff690
+ 25658.50 screen days page 4a9a58026eff6e2a
+ 25659.50 screen days page f1b33aaa445dcf36
+ 25660.50 screen days page f7dc7e2ab0621fa3
+ 25661.50 screen days page dba3b645f80eafcf
+ 25662.50 screen days page 3d3b478443071c0c
+ 25693.50 screen days 504072f7d70c02b2
+ 25694.50 screen days page 11b8455264bc5dd5
+ 25695.50 screen days page 0066a31952dc6961
+ 25696.50 screen days page 41781d3e1e71305a
+ 25697.50 screen days page 64e05813f20e7e2b
+ 25698.50 screen days page 129ef11cc7396546
+ 25699.50 screen days page abb09009ffcd6257
+ 25700.50 screen days page a9d82569cf037b3f
+ 25701.50 screen days page ce2310fc4e544885
+ 25702.50 screen days page 49c97efb6d274ad3
+ 25703.50 screen days page 16e7943bd2468613
+ 25704.50 screen days page 884d87adfe6d00c2
+ 25705.50 screen days page 0f2ac69b64a3b96e
+ 25706.50 screen days page 504072f7d70c02b2
+ 25737.50 screen days 889a4c2f808f1652
+ 25738.50 screen days page 33157e371a0f33e2
+ 25739.50 screen days page 2337b959791c633e
+ 25740.50 screen days page 9c85d006ee305a3b
+ 25741.50 screen days page ece9cb4b7245ae37
+ 25742.50 screen days page 3419726339bbf7db
+ 25743.50 screen days page a59b42ddf489d2b2
+ 25744.50 screen days page dcb77dbd344572ea
+ 25745.50 screen days page 7a8f6193e5122dd8
+ 25746.50 screen days page d5139b341558a980
+ 25747.50 screen days page f640902fd7ab5fb2
+ 25748.50 screen days page 123b28a600824c2f
+ 25749.50 screen days page 2323f93462149914
+ 25750.50 screen days page 98df704199987070
+ 25780.01 light 15
+ 25781.50 screen days 481d55d38154c76a
+ 25781.60 light 60
+ 25782.50 screen days page 8d97d669947ef357
+ 25783.50 screen days page b4f88fba61b6ea20
+ 25784.50 screen days page def750624110ca4e
+ 25785.50 screen days page c78f639f620f9fb9
+ 25786.50 screen days page 954e3073d41f20a6
+ 25787.50 screen days page fbf1c218236510d3
+ 25788.50 screen days page be380ac39eea4663
+ 25789.50 screen days page 9a8a5db7d2412031
+ 25790.50 screen days page 523b8579024268b5
+ 25791.50 screen days page 42f42879168d3933
+ 25792.50 screen days page 26c1c4a43ad9848a
+ 25793.50 screen days page 01bcda0106e20275
+ 25794.50 screen days page 0f70120dd462ea0a
+ 25825.50 screen days 88e023540b9a680d
+ 25826.50 screen days page 8e2981437d6d0660
+ 25827.50 screen days page dec926170f5a2300
+ 25828.50 screen days page 0a90114598e4d3c3
+ 25829.50 screen days page 8d6e8755ff0f1df0
+ 25830.50 screen days page d68d9b9b6895c054
+ 25831.50 screen days page 6cf75f8e7afd8ca2
+ 25832.50 screen days page 2a05256e859b101c
+ 25833.50 screen days page ce4be8f0fcb935b8
+ 25834.50 screen days page 6e58f695cafc17db
+ 25835.50 screen days page 170dad789d0530d6
+ 25836.50 screen days page 2a4e400f4e62963f
+ 25837.50 screen days page 46999a36abd7898e
+ 25838.50 screen days page fb85ee8dea6e300d
+ 25868.00 light 15
+ 25869.50 screen days 4122db6efaf99a41
+ 25869.61 light 60
+ 25870.50 screen days page feb0eaf22e918d32
+ 25871.50 screen days page eaa2ec5efb0816be
+ 25872.50 screen days page c3fb0576e6fdb672
+ 25873.50 screen days page 0c354cd73da8eb6b
+ 25874.50 screen days page 871491232b2abc55
+ 25875.50 screen days page 9ed9d2f85f48091f
+ 25876.50 screen days page f08b6ef37e67ce2d
+ 25877.50 screen days page e6f8d1b21b805191
+ 25878.50 screen days page 25aa0371c139436a
+ 25879.50 screen days page 454eb7c08bb5f80f
+ 25880.50 screen days page 7aed008848d0b7ca
+ 25881.50 screen days page 75d71f3cca7e70d7
+ 25882.50 screen days page a6069aba90b1e1a2
+ 25913.50 screen days 5aeb59c853758e2f
+ 25914.50 screen days page 24ec0b4677b7eb96
+ 25915.50 screen days page bd47b6d79efd54be
+ 25916.50 screen days page 319e2b42eec8defa
+ 25917.50 screen days page 2422f3e3b8b296e7
+ 25918.50 screen days page f04976e9b0c0ae89
+ 25919.50 screen days page 9bf637427aefa203
+ 25920.50 screen days page 4eb8e90b9f289140
+ 25921.50 screen days page fe2c3b6255a6cc10
+ 25922.50 screen days page 64ea35854a50d163
+ 25923.50 screen days page f8c3b4bed03dc202
+ 25924.50 screen days page fc52ea9345b3fa37
+ 25925.50 screen days page 80421bc3e8059e70
+ 25926.50 screen days page 5b7b43cf3d5f5eb1
+ 25957.50 screen days a96fb4304006afa1
+ 25958.50 screen days page b99987edb109d4fb
+ 25959.50 screen days page 34392b82b8b58db7
+ 25960.50 screen days page 5cc87f75f754a734
+ 25961.50 screen days page 1f3194cc3a7fee8e
+ 25962.50 screen days page b2506dd857e8bcd7
+ 25963.50 screen days page 1bce4587666e84a9
+ 25964.50 screen days page 0db1f6c243baf33f
+ 25965.50 screen days page aa829245ae1aa277
+ 25966.50 screen days page a69ac3d5b23be3f3
+ 25967.50 screen days page c7ed62fb6700e319
+ 25968.50 screen days page efd94b3bc93705e8
+ 25969.50 screen days page ebc6adb521959b7f
+ 25970.50 screen days page 510e5946cd40ae01
+ 26001.50 screen days eb968179fbc33a58
+ 26002.50 screen days page b3aebd057dd0dc59
+ 26003.50 screen days page 22b904c95e4f5cd2
+ 26004.50 screen days page 8e39bfdf8dce63d5
+ 26005.50 screen days page 02b7fda20b013cd2
+ 26006.50 screen days page 4183bfb21b7ad48a
+ 26007.50 screen days page 4cfec8eea6c70504
+ 26008.50 screen days page 85742c7da54d188a
+ 26009.50 screen days page fa88b69b520e1956
+ 26010.50 screen days page 69b5d46ca5e2c772
+ 26011.50 screen days page fee5448b9a67f284
+ 26012.50 screen days page dcbda71b802ca221
+ 26013.50 screen days page 6232b24ad19b4de1
+ 26014.50 screen days page 8c7e058a1b91d38f
+ 26045.50 screen days f473bcd1f1022dd8
+ 26046.50 screen days page eac742762f35f118
+ 26047.50 screen days page 3b10f559210f9267
+ 26048.50 screen days page eb6408886462b8f4
+ 26049.50 screen days page 4fd86f318272eebd
+ 26050.50 screen days page 34501fcab8488f2f
+ 26051.50 screen days page 27cc975210ff7a81
+ 26052.50 screen days page 2c6b8e447a585b1b
+ 26053.50 screen days page 2d8b27ac23b498f3
+ 26054.50 screen days page 06be9fac5dcdf8ca
+ 26055.50 screen days page bd6183c57e8f3e41
+ 26056.50 screen days page 68ce9b03e00bc994
+ 26057.50 screen days page c9bcdb0cb4a65b70
+ 26058.50 screen days page 261a9a28a5016975
+ 26088.01 light 15
+ 26089.50 screen days d7620080d8f2b08a
+ 26089.61 light 60
+ 26090.50 screen days page bfd31f84aa59fcd5
+ 26091.50 screen days page 2e331dd0e3822fa7
+ 26092.50 screen days page 1c74f0705b3e9cc6
+ 26093.50 screen days page e3e8575986ec2a52
+ 26094.50 screen days page fc3bde98b2531f0d
+ 26095.50 screen days page 4ebd3c18c11edbdb
+ 26096.50 screen days page a814bcae767a0e99
+ 26097.50 screen days page 07d227f9d7b78ecd
+ 26098.50 screen days page b737170f34eaf770
+ 26099.50 screen days page b6574c35f1ff20ab
+ 26100.50 screen days page df9948b9ffa3a95d
+ 26101.50 screen days page f20aec5cb6a7cc58
+ 26102.50 screen days page 56e0d5396b4e3057
+ 26133.50 screen days f10bd1a685535ca8
+ 26134.50 screen days page 36012ec19a397863
+ 26135.50 screen days page 3626aced32bbf22d
+ 26136.50 screen days page db52d93c852a9ad8
+ 26137.50 screen days page 109b3b54bd749fe1
+ 26138.50 screen days page dbbc4436e4f0ed37
+ 26139.50 screen days page 2054bf313cef2659
+ 26140.50 screen days page 5defaf21527de9cf
+ 26141.50 screen days page 67b2afb63c5330ff
+ 26142.50 screen days page 7ab5f47c106098fb
+ 26143.50 screen days page 48edc3562e7c93ed
+ 26144.50 screen days page 3c27185282bfcc68
+ 26145.50 screen days page fb3ed6248365165a
+ 26146.50 screen days page 243cfc0e1b1764a8
+ 26176.01 light 15
+ 26177.50 screen days 5c25cfa4ac24caa8
+ 26177.60 light 60
+ 26178.50 screen days page ae2023dc910c15d5
+ 26179.50 screen days page 29df1d212bfdd8b3
+ 26180.50 screen days page 6993dbb596f4374d
+ 26181.50 screen days page e95404cd93e9d4bc
+ 26182.50 screen days page 929018d5d6cb1996
+ 26183.50 screen days page 0e5fa9256e9e3314
+ 26184.50 screen days page a348a012ce429f7a
+ 26185.50 screen days page 075be6597ac3d67a
+ 26186.50 screen days page 4880997ca6aa5962
+ 26187.50 screen days page 55c9b2738f9e2c84
+ 26188.50 screen days page ef00da60c72f6ac9
+ 26189.50 screen days page eb2494fa726384ee
+ 26190.50 screen days page 389f3f0f91d4183b
+ 26221.50 screen days f84dbe1500df6b27
+ 26222.50 screen days page ce52e0911ec5d844
+ 26223.50 screen days page 41eb6b4504bc20de
+ 26224.50 screen days page 91aaf17362df2462
+ 26225.50 screen days page 3a47adfa120f3335
+ 26226.50 screen days page 1cdb2939720616c1
+ 26227.50 screen days page ab8e6ffe2804eadf
+ 26228.50 screen days page 231090af5e7e47fd
+ 26229.50 screen days page e885eacceb537c29
+ 26230.50 screen days page 3986a96eb579d58d
+ 26231.50 screen days page 5bf54643ae04815b
+ 26232.50 screen days page 5b62b259f490b826
+ 26233.50 screen days page 85c9b037c4040b73
+ 26234.50 screen days page 6f354c46104e0c47
+ 26265.50 screen days 2113c18981781fc2
+ 26266.50 screen days page 1e9af3ca7152657b
+ 26267.50 screen days page afc606a1b678f2f3
+ 26268.50 screen days page 4bc5d2e1365ee90f
+ 26269.50 screen days page 7dda3ffa311e8e81
+ 26270.50 screen days page c69c45695c09ac60
+ 26271.50 screen days page 707449b2aad0581e
+ 26272.50 screen days page ab5a853a30a61a54
+ 26273.50 screen days page 0966a245a5db640c
+ 26274.50 screen days page 472f9a828e03eca9
+ 26275.50 screen days page e8ce2747c673d5b2
+ 26276.50 screen days page bbbe5d200ee3455f
+ 26277.50 screen days page cb7dd0171151d332
+ 26278.50 screen days page 2113c18981781fc2
+ 26308.01 light 15
+ 26309.50 screen days 328daf13471b3923
+ 26309.60 light 60
+ 26310.50 screen days page e18342a0c22c1c8e
+ 26311.50 screen days page c5711a0bbd20ccc5
+ 26312.50 screen days page 463c3db99324d61a
+ 26313.50 screen days page 65ba12cd1ce81bf3
+ 26314.50 screen days page 6ca26d6d22866059
+ 26315.50 screen days page cf77bfde1b6e5ccf
+ 26316.50 screen days page 3c62f34227efd8f9
+ 26317.50 screen days page 4a50f1cd665993e9
+ 26318.50 screen days page fc3dd2b6f46bfdb0
+ 26319.50 screen days page d430e31b22fc1843
+ 26320.50 screen days page adeb1f020cb2a90e
+ 26321.50 screen days page bb4ecfe49c7a7e48
+ 26322.50 screen days page 6571c3a1417bd923
+ 26353.50 screen days e041c5c950d26ed6
+ 26354.50 screen days page c27a0070dcf86d4a
+ 26355.50 screen days page c0bc2f7564ad1ae7
+ 26356.50 screen days page acea87a8dc2efd04
+ 26357.50 screen days page 4b9812ebdb71298a
+ 26358.50 screen days page d828a3823ab46a0f
+ 26359.50 screen days page a5f6f1227916439d
+ 26360.50 screen days page 2e1b9b9be65c3297
+ 26361.50 screen days page 1d3636f6bd91ed9b
+ 26362.50 screen days page ac9e79c0463538a6
+ 26363.50 screen days page 5cb71df9357c246d
+ 26364.50 screen days page eea16ce4da1c3094
+ 26365.50 screen days page 502b929a2ce3109a
+ 26366.50 screen days page e041c5c950d26ed6
+ 26396.00 light 15
+ 26397.50 screen days fc5a3bd6fae24ee0
+ 26397.61 light 60
+ 26398.50 screen days page a13fcbc1c59aaac2
+ 26399.50 screen days page b4b09cd2d740cde2
+ 26400.50 screen days page d8e6e68fe073e0ca
+ 26401.50 screen days page effd42afcc7fed5e
+ 26402.50 screen days page 0f7b3d44c8116bbd
+ 26403.50 screen days page 1c226075f6de97a7
+ 26404.50 screen days page 781603ed7bdf407d
+ 26405.50 screen days page b55c2ae9dfc675e5
+ 26406.50 screen days page d46310c52194576c
+ 26407.50 screen days page de362191c53037e3
+ 26408.50 screen days page 039bacbdcfb23186
+ 26409.50 screen days page 361d6b494a0edb8e
+ 26410.50 screen days page 6446dba7b0d6038e
+ 26441.50 screen days 5e821561b54519f7
+ 26442.50 screen days page bcdc1aacf4b2f166
+ 26443.50 screen days page c25cf5d8a8529fc8
+ 26444.50 screen days page 959c0007cb072b68
+ 26445.50 screen days page 59d77d15104b1ecc
+ 26446.50 screen days page 02ca71e5b60c1d37
+ 26447.50 screen days page 20497680f879dc59
+ 26448.50 screen days page f48f757cfc54ae71
+ 26449.50 screen days page 3a9e29183a3b6d07
+ 26450.50 screen days page c8958377da389faa
+ 26451.50 screen days page dee27946ad6e2b71
+ 26452.50 screen days page 370d1eb588e86fc8
+ 26453.50 screen days page 6f165edd5c4ff66b
+ 26454.50 screen days page 5e821561b54519f7
+ 26485.50 screen days c8e08965a0fdb969
+ 26486.50 screen days page f7fd514ed3c91f7f
+ 26487.50 screen days page cb30942f382309c5
+ 26488.50 screen days page fe24db650e43ac29
+ 26489.50 screen days page 7a068af87d106bfb
+ 26490.50 screen days page 72652b5ad014c34a
+ 26491.50 screen days page d3f48bcf4bee78a8
+ 26492.50 screen days page f5db94bd03dd72c4
+ 26493.50 screen days page 412d3c3c2eba08f2
+ 26494.50 screen days page 2084234b4048f948
+ 26495.50 screen days page e8d6d4d63e203efc
+ 26496.50 screen days page 4f8df338ac8ac549
+ 26497.50 screen days page d28afd1714f9154e
+ 26498.50 screen days page c8e08965a0fdb969
+ 26529.50 screen days 8cda4a12a96648a4
+ 26530.50 screen days page b2598628c0036f35
+ 26531.50 screen days page be8cfee190eca5fc
+ 26532.50 screen days page 6a6d0aa5c9e30647
+ 26533.50 screen days page 90ac979aa044cfc9
+ 26534.50 screen days page 0995c1791394cfd4
+ 26535.50 screen days page c04ed6805fe5b712
+ 26536.50 screen days page b73ffff39fa717da
+ 26537.50 screen days page 8dcb42ba0a372614
+ 26538.50 screen days page bb0bc865984cc9f6
+ 26539.50 screen days page 1cb39071830e1caa
+ 26540.50 screen days page a4bdb341cf90da8f
+ 26541.50 screen days page 8b219bdb19076eb5
+ 26542.50 screen days page 8cda4a12a96648a4
+ 26573.50 screen days f0f532c60e17e93c
+ 26574.50 screen days page 45b735d26edc6397
+ 26575.50 screen days page c9583653289349d7
+ 26576.50 screen days page bb57918af556653c
+ 26577.50 screen days page c4132bb9cfc79ba6
+ 26578.50 screen days page 278832464bacc65f
+ 26579.50 screen days page 7afe211f558ad8ad
+ 26580.50 screen days page 7831598e07fea9f9
+ 26581.50 screen days page f6e9f706536e1b5b
+ 26582.50 screen days page bb697353d9545118
+ 26583.50 screen days page 084cf69ea61b7bad
+ 26584.50 screen days page 4ec7c8f1d46705c4
+ 26585.50 screen days page 1dd6530462c6037d
+ 26586.50 screen days page b9bd20e8edad00b8
+ 26616.01 light 15
+ 26617.50 screen days e49744919d775aab
+ 26617.61 light 60
+ 26618.50 screen days page 157fb091ecc760a9
+ 26619.50 screen days page fef2e72f696af9ad
+ 26620.50 screen days page 5f165e4d2dbfba8a
+ 26621.50 screen days page 049ede6a3b248ff7
+ 26622.50 screen days page 0a8f49876f591b75
+ 26623.50 screen days page 0981706930196233
+ 26624.50 screen days page 5dffd564f24bd6e7
+ 26625.50 screen days page 5d5ddc97ddee9bd1
+ 26626.50 screen days page ca161e40c54383d6
+ 26627.50 screen days page 2a948efb0c6750b3
+ 26628.50 screen days page 1edd786910411b9e
+ 26629.50 screen days page f5e919267b9e8f6b
+ 26630.50 screen days page e49744919d775aab
+ 26661.50 screen days 6e8343cbff113156
+ 26662.50 screen days page a6ebdeeb868baf13
+ 26663.50 screen days page 98a02c33641682f3
+ 26664.50 screen days page b8512442743e5327
+ 26665.50 screen days page 0a5e3b90a56533c6
+ 26666.50 screen days page ed2470820c1b5388
+ 26667.50 screen days page e0d4b1ece7c71cce
+ 26668.50 screen days page af4581c3172ea04a
+ 26669.50 screen days page bfff44e5da326750
+ 26670.50 screen days page f9283f93155b3543
+ 26671.50 screen days page eab62730c655814a
+ 26672.50 screen days page 6ab5e18f37dc8513
+ 26673.50 screen days page bebb3f376e1f4632
+ 26674.50 screen days page 6e8343cbff113156
+ 26704.01 light 15
+ 26705.50 screen days a40ac2003190b537
+ 26705.60 light 60
+ 26706.50 screen days page 5b90a24b54b5975a
+ 26707.50 screen days page 31260ba2c20f4e3e
+ 26708.50 screen days page d6bcee8f0e3e38fe
+ 26709.50 screen days page 44c113b2fd3b0441
+ 26710.50 screen days page 96b650ff35030a65
+ 26711.50 screen days page 210cc5b51f2eb78b
+ 26712.50 screen days page 7a6b86a676aead47
+ 26713.50 screen days page 39fea5079d1bc81d
+ 26714.50 screen days page fb614df24815921e
+ 26715.50 screen days page f418c71ac8f5b6b7
+ 26716.50 screen days page 7f47fcdbe5d9f9f6
+ 26717.50 screen days page af3dbdf776093110
+ 26718.50 screen days page a40ac2003190b537
+ 26749.50 screen days c2d232ccf3edd3e0
+ 26750.50 screen days page 989c6ff281fa4f03
+ 26751.50 screen days page 34cc1800395aa32f
+ 26752.50 screen days page 1bb2288204127a3b
+ 26753.50 screen days page 9b56d1918c9cb8ab
+ 26754.50 screen days page d1a551b4027421b0
+ 26755.50 screen days page 9fe38f63c4b60396
+ 26756.50 screen days page 7cb600dce59d32c2
+ 26757.50 screen days page cd1c1f4126751fe4
+ 26758.50 screen days page 4114fc1c5b24fbcf
+ 26759.50 screen days page af3a11383267f96e
+ 26760.50 screen days page 8c87b330e6d4717c
+ 26761.50 screen days page 4d3146d6a07341db
+ 26762.50 screen days page c926a8cf3121ddd7
+ 26793.50 screen days bb9b5501597482a8
+ 26794.50 screen days page 122adbfef86fd7e1
+ 26795.50 screen days page 0d97bfd633eaedd1
+ 26796.50 screen days page 6e063393a3d03399
+ 26797.50 screen days page ac1b0f101e1800df
+ 26798.50 screen days page 81ed1b901b1b25a6
+ 26799.50 screen days page 25f8718d54484544
+ 26800.50 screen days page 4eb3a029dca3b1b8
+ 26801.50 screen days page 5c2b249d038a16ca
+ 26802.50 screen days page 242bd2f686c58597
+ 26803.50 screen days page e4681f792fc64a8c
+ 26804.50 screen days page c4d85290522ff6b1
+ 26805.50 screen days page cab6c4d320c0786e
+ 26806.50 screen days page bb9b5501597482a8
+ 26836.01 light 15
+ 26837.50 screen days a1607eaa84005fd2
+ 26837.60 light 60
+ 26838.50 screen days page 71b5f7b96923e3d4
+ 26839.50 screen days page d818b4801055569c
+ 26840.50 screen days page 7366f131ab1969b8
+ 26841.50 screen days page 8ab9cf8c2ffd19a1
+ 26842.50 screen days page d745bb3e1d1b11db
+ 26843.50 screen days page cff2a4d982c63021
+ 26844.50 screen days page 9a7cac0c7892c861
+ 26845.50 screen days page 2b165e036eb40a3f
+ 26846.50 screen days page 68d3b518563838fc
+ 26847.50 screen days page f77fd49eead29f59
+ 26848.50 screen days page a6aaf1d0c65c1c48
+ 26849.50 screen days page bbd2888573e5de63
+ 26850.50 screen days page a1607eaa84005fd2
+ 26881.50 screen days 2654a3ed023379f7
+ 26882.50 screen days page 75b7d4fc6f72e6ea
+ 26883.50 screen days page ceea9e2b97064fc6
+ 26884.50 screen days page b9cf09b492a62b3a
+ 26885.50 screen days page ed993152ca84c18a
+ 26886.50 screen days page a74f8252e1910305
+ 26887.50 screen days page c89c3fc59fd9b8bb
+ 26888.50 screen days page 2f4cb4145e8a99ef
+ 26889.50 screen days page 0ee7fd805a15b2d5
+ 26890.50 screen days page 15f8e69ac9e51cca
+ 26891.50 screen days page f4c5878937d2c2c7
+ 26892.50 screen days page 4b0772d7d6ca965e
+ 26893.50 screen days page 7dd00ebae5a995ac
+ 26894.50 screen days page 2654a3ed023379f7
+ 26924.00 light 15
+ 26925.50 screen days f3503d6af254dfdc
+ 26925.61 light 60
+ 26926.50 screen days page 365382820c5ea6e9
+ 26927.50 screen days page 9bc1061a94c14cdd
+ 26928.50 screen days page 895345a20d3a0bfd
+ 26929.50 screen days page 3d11495295eeb8ec
+ 26930.50 screen days page e684252c18ab6f12
+ 26931.50 screen days page fff6a4c7af05c7e4
+ 26932.50 screen days page 19ec576f25cf2444
+ 26933.50 screen days page c90e383daeaf331e
+ 26934.50 screen days page 33965fc20297fb71
+ 26935.50 screen days page a11c709a886ab528
+ 26936.50 screen days page 922347ffa159732d
+ 26937.50 screen days page 4308108fbfc5ea17
+ 26938.50 screen days page f3503d6af254dfdc
+ 26969.50 screen days c69754a2e6730016
+ 26970.50 screen days page 0000c232bd98bea8
+ 26971.50 screen days page 7aa8378d48e19379
+ 26972.50 screen days page 913a38965f43c0f1
+ 26973.50 screen days page 830800b4af9ced2c
+ 26974.50 screen days page bef774b04984bef6
+ 26975.50 screen days page c1ed3e86bb3e9b48
+ 26976.50 screen days page 92c69b7ca9322ef0
+ 26977.50 screen days page 535c0bfdf80e373e
+ 26978.50 screen days page 6a19b9132b2df729
+ 26979.50 screen days page c179e7444edf6b5c
+ 26980.50 screen days page 7c536f64afc26129
+ 26981.50 screen days page 32e64c5642649f3f
+ 26982.50 screen days page 13aea0c2ed656016
+ 27013.50 screen days df4a8c69165d9469
+ 27014.50 screen days page 64602f5fa01566a9
+ 27015.50 screen days page d2c0d4263ee1e0b9
+ 27016.50 screen days page 9ceb0cb6af40e025
+ 27017.50 screen days page ae2193f5ad7ca47e
+ 27018.50 screen days page db19af075546be3a
+ 27019.50 screen days page 19a591f8bdb13d84
+ 27020.50 screen days page 7c84c326f09ea994
+ 27021.50 screen days page 8e326f9b4aa41856
+ 27022.50 screen days page dbe3450a26751881
+ 27023.50 screen days page b9e8b8fa0b699700
+ 27024.50 screen days page 4afbe2633a76693d
+ 27025.50 screen days page bad59a0dc09edc64
+ 27026.50 screen days page df4a8c69165d9469
+ 27057.50 screen days 59603f470f192f04
+ 27058.50 screen days page 00e7d39e7f9e7df8
+ 27059.50 screen days page 53c1124fa4f0d85c
+ 27060.50 screen days page 7ac2a4c82f271468
+ 27061.50 screen days page d3dae5835c6f5c9f
+ 27062.50 screen days page 0cb6578050dd35a4
+ 27063.50 screen days page bfcc8b99511434d2
+ 27064.50 screen days page 8a677a0357244b11
+ 27065.50 screen days page 5b4f9d66977c6e23
+ 27066.50 screen days page a79c4ca8dc08e5d4
+ 27067.50 screen days page 77cf4084d097c2dd
+ 27068.50 screen days page 0210bcf44fc3be24
+ 27069.50 screen days page 05dcaaa081b61711
+ 27070.50 screen days page 59a7c163bbb60eb3
+ 27101.50 screen days d90acf9a96a8c0d3
+ 27102.50 screen days page a2348536b76d3583
+ 27103.50 screen days page 800449ce5151ce07
+ 27104.50 screen days page 3b3a91bb091aae67
+ 27105.50 screen days page c459ca355a7ed90d
+ 27106.50 screen days page 4086c0e7641412ef
+ 27107.50 screen days page 7907725ca6897b19
+ 27108.50 screen days page 6ed5080c9c95fa36
+ 27109.50 screen days page cb763a400344eb24
+ 27110.50 screen days page 250ac576e0ca2fa3
+ 27111.50 screen days page 7b55deecee804bb6
+ 27112.50 screen days page 7d72b8e76a3d1823
+ 27113.50 screen days page 2511a15c4b139fb2
+ 27114.50 screen days page 3ccbe5cd67ff07c2
+ 27114.50 end
+== phone
+     0.00 join
+     0.00 light 60
+     4.44 fetch weather 0
+     5.24 fetch orbit
+     6.14 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     6.14 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     6.14 fetch launches 0
+     6.50 screen start a9952ccab80095ed
+     6.84 fetch score
+    27.50 screen ready ee187106769029f4
+    27.76 fetch weather 1
+    31.50 screen metric 05c65507440a1753
+    32.50 screen h24 d6b8335295d980cb
+    33.50 screen theme cb92a229b3af19f3
+    33.56 fetch launches 1
+    99.50 screen day passes 63fd83b777794bbe
+   104.50 screen strict 63fd83b777794bbe
+   104.51 look 1
+   104.51 light 30
+   105.50 screen more 63fd83b777794bbe
+   115.50 screen page e72521bf653957cb
+   116.50 screen page 03c3813f708fe702
+   117.50 screen page 9a4b70461d976b00
+   118.50 screen page 1c9dc3c741c5761d
+   119.50 screen page ea69b9576f832e21
+   120.50 screen page 57fc1448765a6997
+   121.50 screen page 125d14edd7e52948
+   122.50 screen page 85dd61ad0fbb58f2
+   123.50 screen page b2c8cdf3ad968c52
+   124.50 screen page 5949c85188aa1eaa
+   125.50 screen page 506d8d6635c116f3
+   126.50 screen page 24385551ae9318b9
+   127.50 screen page de8c36a5a22bcba7
+   128.50 screen one page 7bc3fcd088512abb
+   129.50 screen one page cab4ec8774938342
+   130.50 screen charging cab4ec8774938342
+   132.50 restart
+== setup
+     0.00 join
+     0.00 light 60
+     4.44 fetch weather 0
+     5.24 fetch orbit
+     6.14 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     6.14 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     6.14 fetch launches 0
+     6.50 screen start a9952ccab80095ed
+     6.84 fetch score
+    27.50 screen ready ee187106769029f4
+    32.52 saved setup=01
+    34.00 restart
+== off
+     0.00 join
+     0.00 light 60
+     4.44 fetch weather 0
+     5.24 fetch orbit
+     6.14 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     6.14 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     6.14 fetch launches 0
+     6.50 screen start a9952ccab80095ed
+     6.84 fetch score
+    27.50 screen ready ee187106769029f4
+    30.12 off
+    30.12 restart
+== first
+     0.00 flash erased
+     0.00 light 80
+     0.00 setup network
+     6.50 screen start 17bedd4129dd676a
+    27.50 screen ready 17bedd4129dd676a
+    29.50 restart
+== again
+     0.00 erased setup
+     0.00 light 80
+     0.00 setup network
+     6.50 screen start 89c9a888466ff7ee
+    27.50 screen ready 89c9a888466ff7ee
+    29.50 restart
+== hello
+     0.00 erased lat
+     0.00 erased tz
+     0.00 join
+     0.00 light 60
+     3.00 fetch place Chicago, IL
+     3.50 saved lat=34312e383738313000
+     3.50 saved tz=435354364344542c4d332e322e302c4d31312e312e3000
+     3.50 fetch weather 0
+     4.30 fetch orbit
+     5.20 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     5.20 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     5.20 fetch launches 0
+     5.90 fetch score
+     6.50 screen start aaf404d42b456551
+    27.50 screen ready aaf404d42b456551
+    28.50 screen hello aaf404d42b456551
+    59.50 screen hello aaf404d42b456551
+    59.63 saved hello=00
+    60.50 screen touched 96458ef043da7192
+    73.50 screen clock 7755a0ac688d0ac3
+   174.50 screen clock f0944d8b1c6a7b79
+   175.50 end
+== helloleft
+     0.00 erased lat
+     0.00 erased tz
+     0.00 join
+     0.00 light 60
+     3.00 fetch place Chicago, IL
+     3.50 saved lat=34312e383738313000
+     3.50 saved tz=435354364344542c4d332e322e302c4d31312e312e3000
+     3.50 fetch weather 0
+     4.30 fetch orbit
+     5.20 saved tle1=31203235353434552039383036374120202032363335372e393631373830393420202e3030303030303030202030303030302d30202039333730302d34203020203939393000
+     5.20 saved tle2=32203235353434202035312e36333230202038302e383036302030303036333230202033392e30343731203332302e393631352031352e343939373036363220202020313200
+     5.20 fetch launches 0
+     5.90 fetch score
+     6.50 screen start aaf404d42b456551
+    27.50 screen ready aaf404d42b456551
+   728.50 screen gave up 1be36ba0af549069
+   728.50 end
+== lost
+     0.00 erased lat
+     0.00 erased tz
+     0.00 join
+     0.00 light 60
+     3.00 fetch place Nowhere
+     6.50 screen start 6d1db45a5e0bc322
+    27.50 screen ready 6d1db45a5e0bc322
+    31.01 light 15
+    88.50 screen lost 6d1db45a5e0bc322
+    88.50 end

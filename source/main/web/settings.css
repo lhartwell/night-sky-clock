@@ -1,0 +1,133 @@
+/* Night Sky Clock. Copyright (C) 2026 Maka Hartwell. See NOTICE.txt
+   SPDX-License-Identifier: GPL-3.0-only */
+:root {
+  color-scheme: dark;
+}
+h3 {
+  font-size: 18px;
+  margin: 14px 0 0;
+  color: #ffc45c;
+}
+h3.d {
+  border-top: 1px solid #2a3454;
+  margin: 22px -14px 0;
+  padding: 18px 14px 0;
+}
+h3 + label {
+  margin-top: 8px;
+}
+body {
+  font: 18px/1.4 system-ui;
+  background: #080c1c;
+  color: #f2f1ea;
+  max-width: 28em;
+  margin: auto;
+  padding: 18px 18px 110px;
+}
+label {
+  display: block;
+  margin: 16px 0 5px;
+  color: #b9c2dc;
+}
+small {
+  display: block;
+  color: #98a2c0;
+  margin-top: 5px;
+  font-size: 15px;
+}
+input,
+select,
+button {
+  font: inherit;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #3a4467;
+  background: #141b33;
+  color: inherit;
+}
+input[type='range'] {
+  padding: 12px 0;
+  accent-color: #ffc45c;
+}
+.k {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  color: #f2f1ea;
+  margin: 13px 0;
+}
+.k input {
+  width: 24px;
+  height: 24px;
+  flex: none;
+  accent-color: #ffc45c;
+}
+.c {
+  display: flex;
+  gap: 8px;
+}
+.c input[type='color'] {
+  width: 64px;
+  padding: 4px;
+  height: 52px;
+}
+.c button {
+  width: auto;
+  white-space: nowrap;
+  background: #24305a;
+  border: 0;
+}
+details {
+  border: 1px solid #2a3454;
+  border-radius: 12px;
+  padding: 0 14px;
+  margin: 10px 0;
+}
+details[open] {
+  padding-bottom: 16px;
+}
+.w {
+  font-size: 15px;
+}
+summary {
+  padding: 14px 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+a {
+  color: #7fd6e8;
+}
+.g:disabled {
+  background: #2a3454 !important;
+  color: #8a94b4 !important;
+  cursor: default;
+}
+.g {
+  background: #ffc45c;
+  color: #080c1c;
+  border: 0;
+  font-weight: 600;
+  margin-top: 22px;
+}
+.f {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #080c1c;
+  padding: 12px 18px;
+  border-top: 1px solid #2a3454;
+}
+.f .g {
+  margin: 0 auto;
+  display: block;
+  max-width: 26em;
+}
+#s {
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 10px;
+  border: 1px solid #3a4467;
+}

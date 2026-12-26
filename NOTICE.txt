@@ -1,0 +1,22 @@
+Night Sky Clock
+Copyright (C) 2026 Maka Hartwell
+
+This program is free software: you can redistribute it and/or modify it under the terms of version 3 of the GNU General
+Public License, as published by the Free Software Foundation.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied
+warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+The full license is in the file LICENSE. If it is missing, see <https://www.gnu.org/licenses/>.
+
+
+Additional permission under GNU GPL version 3 section 7
+
+If you modify this program, or any covered work, by linking or combining it with ESP-IDF or with the libraries that
+Espressif Systems provides for its chips, including those it provides only in compiled form (such as the Wi-Fi and radio
+libraries), the copyright holder of this program grants you additional permission to convey the resulting work. The
+Corresponding Source for such a combination need not include source code for the parts that Espressif provides only in
+compiled form.
+
+
+Parts by other people keep their own licenses. They are listed in LICENSES/README.txt.
